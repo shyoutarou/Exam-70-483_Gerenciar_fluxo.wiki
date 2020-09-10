@@ -45,7 +45,7 @@ Os algoritmos comuns de escalonamento de sistemas em lote incluem:
 | Algoritmo Fair-Share  |  	O escalonamento é feito considerando o dono dos processos, onde cada usuário recebe uma fração da CPU e processos são escalonados procurando garantir essa fração. Se um usuário A possui mais processos que um usuário B e os dois têm a mesma prioridade, os processos de A serão mais demorados que os do B. |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/runrun.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/runrun.png" alt="Image" width="400px" />
 </p>
 
 Exemplo : Executar um navegador(chrome, Firefox) e enviar um e-mail e executar aplicativo do sistema (MS Word, calculadora ou Excel simultaneamente.
@@ -74,25 +74,25 @@ Thread é a unidade de execução básica de um programa em execução. Nas vers
 - **Monothread**: Os sistemas que suportam uma única thread (em real execução), uma thread deve aguardar a conclusão de outra ação.
  
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/monothread.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/monothread.png" alt="Image" width="400px" />
 </p>
 
 - **Multithread**: os sistemas que suportam múltiplas threads;
 o	Compartilham o ambiente de execução de um único processo
 o	Em uma CPU de núcleo único, o processo alterna entre threads.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/multithreadunico.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/multithreadunico.png" alt="Image" width="400px" />
 </p>
  
 o	Em uma CPU com vários núcleos, os dois threads podem executar em paralelo
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/multithreadvarios.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/multithreadvarios.png" alt="Image" width="400px" />
 </p>
  
 
 Exemplo: O melhor exemplo de thread são as guias de um navegador. Se você tem 5 abas que estão sendo abertas e usadas, então o programa realmente cria 5 threads do programa (multi-threading).
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/firefox.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/firefox.png" alt="Image" width="400px" />
 </p>
 
  
@@ -129,7 +129,7 @@ Por padrão, um programa tem um thread chamado Main Thread. O thread principal i
 A propriedade ThreadState é útil para fins de diagnóstico, mas inadequada para sincronização, porque o estado de um thread pode mudar entre o teste do ThreadState e a atuação nessas informações.
   
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threadstate.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threadstate.png" alt="Image" width="500px" />
 </p>
 
 ### Usos e mau uso de thread
@@ -152,17 +152,18 @@ O thread também incorre em um custo de recurso e CPU na programação e troca d
 ### Gerenciando um thread
 
 A classe Thread não é algo que você deve usar em seus aplicativos, exceto quando você tiver necessidades especiais. No entanto, ao usar a classe Thread, você tem controle sobre todas as opções de configuração. Você pode, por exemplo, especificar a prioridade do seu Thread, informar ao Windows que seu Thread está demorando ou configurar outras opções avançadas.  A classe System.Threading.Thread contém os seguintes métodos e propriedades comuns, que são úteis para gerenciar um thread.
-| Propriedades | Descrição | 
-|:----------|------|
-| CurrentContext | Obtém o contexto atual no qual o thread está em execução. | 
-| CurrentThread  | Obtém o thread em execução no momento. |
-| IsAlive  |  Obtém um valor que indica o status de execução do thread atual. | 
-| IsBackground | Obtém ou define um valor que indica se um thread é ou não um thread de segundo plano. | 
-| IsThreadPoolThread  |  Obtém um valor que indica se um thread pertence ao pool de threads gerenciados ou não. |
-| ManagedThreadId  | Obtém um identificador exclusivo para o thread gerenciado atual. | 
-| Name | Obtém ou define o nome do thread. | 
-| Priority  |  Obtém ou define um valor que indica a prioridade de agendamento de um thread. |
-| ThreadState  |  Obtém um valor que contém os estados do thread atual. | 
+
+|     Propriedades          |     Descrição                                                                                   |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+|     CurrentContext        |     Obtém o contexto   atual no qual o thread está em execução.                                 |
+|     CurrentThread         |     Obtém o thread em   execução no momento.                                                    |
+|     IsAlive               |     Obtém um valor que   indica o status de execução do thread atual.                           |
+|     IsBackground          |     Obtém ou define um   valor que indica se um thread é ou não um thread de segundo plano.     |
+|     IsThreadPoolThread    |     Obtém um valor que   indica se um thread pertence ao pool de threads gerenciados ou não.    |
+|     ManagedThreadId       |     Obtém um   identificador exclusivo para o thread gerenciado atual.                          |
+|     Name                  |     Obtém ou define o   nome do thread.                                                         |
+|     Priority              |     Obtém ou define um   valor que indica a prioridade de agendamento de um thread.             |
+|     ThreadState           |     Obtém um valor que   contém os estados do thread atual.                                     |
 
 | Métodos | Descrição | 
 |:----------|------|
@@ -234,15 +235,15 @@ Console.WriteLine("Hello From Main Thread");
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/hellofrom.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/hellofrom.png" alt="Image" width="350px" />
 </p>
 
 O Tópico Principal inicializa “mythread” e imprime “Hello From Main Thread”. Enquanto "mythread" estava sendo inicializado, "myThread.Start ()" altera seu estado para execução e depois executa "MyThreadMethod ()". "Hello From Main Thread" fazia parte do MainThread e foi exibido na tela primeiro, porque "myThread" estava demorando para mudar seu estado para execução.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/mythread.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/mythread.png" alt="Image" width="500px" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/hellothread.png" alt="Image" width="100%" />
+  <img src="https://raw.gibusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/hellothread.png" alt="Image" width="400px" />
 </p>
 
 ### ParameterizedThreadStart
@@ -329,7 +330,7 @@ Console.WriteLine("Hello From Main Thread");
 Desta vez, devido ao método “mythread.Join()”, MainThread (thread de chamada) imprimirá “Hello From Main Thread” por último, porque o método “mythread.join ()” força MainThread (thread de chamada) a esperar até que mythread seja não encerrado.
   
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/mythreadjoin.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/mythreadjoin.png" alt="Image" width="500px" />
 </p>
 
 ### Thread.Sleep
@@ -543,7 +544,7 @@ static void Main(string[] args)
 No snippet de código acima, o threadA e o threadB têm seus valores locais exclusivos com o atributo "ThreadStatic" _count_ts. Ambos os threads aumentaram o valor de _count 10 vezes. O resultado final não é 19, porque cada thread aumentou o valor de sua cópia local da variável _count_ts. Na variável _count não marcou com o atributo "ThreadStatic", portanto, os dois threads compartilharam a mesma variável _count. Quando um thread incrementa o valor de _count, ele afeta o valor da _count que é usada no outro thread chegando o valor até 19.
  
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threadb.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threadb.png" alt="Image" width="350px" />
 </p>
 
 ### Classe ThreadLocal<T>
@@ -636,7 +637,7 @@ myThread.Start();
 Console.WriteLine("Hello From Main Thread");
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threadstart.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threadstart.png" alt="Image" width="350px" />
 </p>
 
 
@@ -675,7 +676,7 @@ Task task = Task.Run(() =>
 });
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/ellapsed.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/ellapsed.png" alt="Image" width="400px" />
 </p>
 
 ### Classe BackgroundWorker 
@@ -787,7 +788,7 @@ Um dos maiores problemas mencionados anteriormente foi que seu aplicativo pode n
 
 Os aplicativos Windows Forms e WPF têm threads dedicados que atualizam a interface do usuário para evitar uma situação que possa surgir em aplicativos multithread, chamados condições de corrida (race conditions). Uma condição de corrida ocorre quando dois ou mais threads acessam dados compartilhados, para gravação, ao mesmo tempo. Se você tentar atualizar a interface do usuário (thread em primeiro plano) de outro thread (que realiza o serviço, em segundo plano), o .NET Framework emitirá uma InvalidOperationException contendo a seguinte mensagem:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/lblresult.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/lblresult.png" alt="Image" width="400px" />
 </p>
 
 Se o BackgroundWorker for iniciado a partir de outra thread a partir da interface do usuário, você obteria a mesma exceção mencionada anteriormente. 
@@ -827,21 +828,28 @@ A classe System.Threading.ThreadPool oferece vários métodos estáticos que voc
 | Método | Descrição | 
 |:----------|------|
 | CorSetMaxThreads | Função definida no arquivo mscoree.h. Para alterar o número de threads de código não gerenciado | 
-| GetAvailableThreads  |  1.17.3 |
-|Expo  |  Recupera a diferença entre o número máximo de threads do pool de threads retornados pelo método GetMaxThreads e o número de ativos no momento. Isso representa o número de threads que podem selecionar itens de trabalho da fila.  | 
+| GetAvailableThreads  |   Recupera a diferença entre o número máximo de threads do pool de threads retornados pelo método GetMaxThreads e o número de ativos no momento. Isso representa o número de threads que podem selecionar itens de trabalho da fila.  | 
 | GetMaxThreads | Recupera o número real máximo de threads que podem ser criados pelo pool de threads | 
-| GetMinThreads  |  Recupera o número real mínimosde threads que estarão disponíveis no pool de threads |
+| GetMinThreads  |  Recupera o número real mínimo de threads que estarão disponíveis no pool de threads |
 | QueueUserWorkItem | Adiciona uma solicitação de execução à fila do conjunto de threads. Se houver threads disponíveis no pool de threads, a solicitação será executada imediatamente. | 
 | SetMaxThreads  | Define o número máximo de threads que podem ser criados no pool de threads. |
 | SetMinThreads  |  Define o número mínimo de threads que estarão disponíveis no conjunto de threads a qualquer momento. | 
 | RegisterWaitForSingleObject  | 	Registra um método a ser chamado quando o WaitHandle é especificado quando o primeiro parâmetro é sinalizado ou quando o tempo limite especificado como quarto parâmetro passa. Esse método possui quatro sobrecargas, uma para cada modo, que o tempo limite pode ser expresso como: int, long, unsigned int ou TimeSpan. | 
 	
 Essa lista não está completa e é recomendado não utilizar nenhum desses métodos. Dessa lista, é mais provável que você use apenas um método: QueueUserWorkItem. O ThreadPool terá um desempenho melhor com seu próprio algoritmo de alocação de threads. Tocar com os limites do conjunto de threads geralmente resulta em desempenho pior, não melhor. Se você acha que seu aplicativo precisa de centenas ou milhares de threads, há algo seriamente errado com a arquitetura do aplicativo e a maneira como ele está usando threads. O método QueueUserWorkItem tem duas sobrecargas:
-- public static bool QueueUserWorkItem (WaitCallback callBack)
-- public static bool QueueUserWorkItem (WaitCallback callBack, Object state)
+
+```csharp
+public static bool QueueUserWorkItem (WaitCallback callBack)
+public static bool QueueUserWorkItem (WaitCallback callBack, Object state)
+```
+
 
 O parâmetro do tipo System.Threading.WaitCallback, é um delegado definido da seguinte forma:
-- public delegate void WaitCallback(Object state)
+
+```csharp
+public delegate void WaitCallback(Object state)
+```
+
 
 O pool de threads funciona da seguinte maneira. Quando você precisa que um método de execução longa seja executado em um thread separado, em vez de criar um novo thread, chame o método QueueUserWorkItem para colocar um novo item de trabalho em uma fila gerenciada pelo pool de threads. Não é possível cancelar um item de trabalho após ele ter sido enfileirado. Se houver um thread inativo no pool, ele seleciona o item de trabalho e o executa até a conclusão, como qualquer thread. Se não houver um thread disponível e o número total no pool for menor que MaxThreads, o pool criará um novo thread para executar o item de trabalho; caso contrário, o item de trabalho do trabalho aguardará na fila pelo primeiro thread disponível. SetMinThread é usado para preencher previamente o pool com threads para melhorar o desempenho do seu aplicativo quando você souber que irá usar o pool de threads. A prioridade de um thread em pool pode ser alterada (Thread.CurrentThread.Priority = ThreadPriority.AboveNormal) , e ele será restaurado ao normal quando liberado de volta para o pool
 
@@ -1041,8 +1049,7 @@ Na maioria das vezes, você precisa executar algum trabalho de forma unitária e
 | Comparação | Threads | Tasks |
 |:----------|------|---------------------|
 | Namespace | System.Threading |  System.Threading.Tasks |
-| Definição  | 1.	É uma forma de um processo dividir a si mesmo em duas ou mais tarefas que podem ser executadas concorrentemente. <br> 
-2.	É algo mais próximo do concreto. É um dos muitos possíveis trabalhadores que executa essa tarefa.	 | 1.	Representa uma unidade de trabalho que deverá ser realizada, é uma promessa, ou seja, uma ```Task<T>``` promete devolver um T em algum momento mais tarde. <br> 2.	É algo mais abstrato. É algo que você deseja fazer, está se dizendo que precisa de algo pronto em algum momento futuro.  |
+| Definição  | 1.	É uma forma de um processo dividir a si mesmo em duas ou mais tarefas que podem ser executadas concorrentemente. <br>  2.	É algo mais próximo do concreto. É um dos muitos possíveis trabalhadores que executa essa tarefa.	 | 1.	Representa uma unidade de trabalho que deverá ser realizada, é uma promessa, ou seja, uma ```Task<T>``` promete devolver um T em algum momento mais tarde. <br> 2.	É algo mais abstrato. É algo que você deseja fazer, está se dizendo que precisa de algo pronto em algum momento futuro.  |
 |Exemplo  | Thread.Sleep() consome processamento para esperar um tempo |  Task.Delay() cria uma interrupção no processador (através do OS) para o código ser invocado. |
 | Retorno  |  Não há mecanismo direto para retornar o resultado. |  Pode retornar um resultado |
 | Exceção  |  Se ocorrer uma exceção não é possível capturá-la na função Pai. |  Uma Task filha pode propagar para a Task pai. |
@@ -1144,7 +1151,7 @@ Task.Factory.StartNew(() =>
 }, CancellationToken.None, TaskCreationOptions.None, TaskScheduler.Default);
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/numbercities.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/numbercities.png" alt="Image" width="300px" />
 </p>
 
 Criando a tarefa dessa maneira, ela será executada pelo thread da interface do usuário assim que o thread da interface do usuário puder processá-lo.
@@ -1178,13 +1185,14 @@ Para criar uma tarefa que não retorna um valor, usamos uma classe Task do names
 |     WhenAny()          |     Este método   estático cria uma tarefa que é marcada como concluída quando qualquer uma das   tarefas enviadas como parâmetros é concluída.    |
 
 A propriedade estática Factory é do tipo TaskFactory e é usada para criar novas tarefas. A tabela abaico descreve alguns dos métodos mais comuns.
+
+
 |     Métodos            |     Descrição                                                                                                                                               |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |     ContinueWhenAll    |     Cria uma tarefa   que inicia quando todas as tarefas enviadas como parâmetros são concluídas.                                                           |
 |     ContinueWhenAny    |     Cria uma tarefa   que inicia quando qualquer uma das tarefas enviadas como parâmetros é   concluída.                                                    |
 |     FromAsync          |     Vários métodos sobrecarregados usados para trazer o código APM antigo   para o novo modelo TAP, envolvendo uma tarefa em torno da chamada assíncrona    |
 |     StartNew           |     Vários métodos sobrecarregados usados para criar uma tarefa e   iniciá-la.                                                                              |
-
 
 A tarefa é uma parte importante da programação assíncrona e é executada em um thread ThreadPool. Geralmente, uma expressão lambda é usada para especificar o trabalho que a Tarefa deve executar.
 
@@ -1282,12 +1290,15 @@ Com a classe de Task, ao invés de invocar o método Start(), você pode invocar
 
 O Task.Run() retorna e executa uma tarefa atribuindo uma unidade de trabalho na forma de um método ("myMethod"). No .NET 4.5, é preferível usar o Task.Run porque gerencia o Task com mais eficiência do que o Task.Factory.StartNew. Isso de forma alguma obsoleta o Task.Factory.StartNew, mas deve ser simplesmente considerado uma maneira rápida de usar o Task.Factory.StartNew sem a necessidade de especificar vários parâmetros. De fato, o Task.Run é realmente implementado em termos da mesma lógica usada para Task.Factory.StartNew, apenas transmitindo alguns parâmetros padrão. Quando você passa uma ação para Task.Run:
 
-```Task.Run(someAction);```
+```csharp
+Task.Run(someAction);
+```
 
 isso é exatamente equivalente a:
 
-```Task.Factory.StartNew(someAction, CancellationToken.None, TaskCreationOptions.DenyChildAttach, TaskScheduler.Default);```
-
+```csharp
+Task.Factory.StartNew(someAction, CancellationToken.None, TaskCreationOptions.DenyChildAttach, TaskScheduler.Default);
+```
 ```csharp
 //initialize and Run mytask and assign
 //a unit of work in form of 'myMethod()'
@@ -1537,20 +1548,21 @@ As tarefas são executadas de forma assíncrona em um thread do conjunto de thre
 ### Aguarde uma ou mais tarefas
 
 O método Wait bloqueia a execução de um thread de chamada até que a execução de uma tarefa especificada seja concluída. A seguir, são apresentados métodos importantes de espera que ajudam a sincronizar um thread principal com as Tarefas.
-|     Metodos                                                                                                                                                                                                                   |     Descrição                                                                                                                                                                                |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     Wait()                                                                                                                                                                                                                    |     Bloqueia o thread de chamada até que a tarefa   especificada conclua sua execução.                                                                                                       |
-|                                       |      Task myTask = Task.Run(() => {   Thread.Sleep(1000);}); //1 Sec  <br>   myTask.Wait();                                                                                                                                                                               													       |
-|     Wait   <br>  (milissegundos)                                                                                                                                                                                              |     Bloqueia a execução de um thread de chamada até a   tarefa especificada terminar ou um intervalo de tempo limite decorrido.                                                              |
-|       				|      Task myTask = Task.Run(() => {   Thread.Sleep(2000);}); //2 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(500);}); //1/2 Sec   <br>  myTask.Wait(1000);// wait for 1 sec  <br>   myTask2.Wait(1000);// wait for 1 sec                                                                                                                                              |
-|     WaitAll()                                                                                                                                                                                                                 |     Bloqueia a execução de um thread de chamada até   que todas as tarefas especificadas concluam sua execução. Todos os objetos de   tarefa devem ser referenciados em uma única matriz.    |
-|                                       |      Task myTask1 = Task.Run(() => {   Thread.Sleep(100); }); //1/10 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(500); }); //1/2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };  <br>   Task.WaitAll(allTasks);                                                                                                                                                        |
-|     WaitAll <br>    (milissegundos)                                                                                                                                                                                           |     Bloqueia a execução de um thread de chamada até   que todas as tarefas especificadas terminem ou que um intervalo de tempo   limite termine.                                             |
-|     					|      Task myTask1 = Task.Run(() => {   Thread.Sleep(500); }); //1/2 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(2000); }); //2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };  <br>   Task.WaitAll(allTasks, 1200);                                                                                                                                                    |
-|     WaitAny()                                                                                                                                                                                                                 |     Bloqueia a execução de um thread de chamada até   que a qualquer  tarefa de uma coleção   de tarefas conclua sua execução.                                                               |
-|     			                |      Task myTask1 = Task.Run(() => {   Thread.Sleep(1000); }); //1 Sec   <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(500); }); //1/2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };  <br>   Task.WaitAny(allTasks);                                                                                                                                                         |
-|     WaitAny <br> (milissegundos)                                                                                                                                                                                              |     Bloqueia a execução de um thread de chamada até   que qualquer tarefa de uma coleção de tarefas seja concluída ou que um   intervalo de tempo limite termine.                            |
-|     				        |      Task myTask1 = Task.Run(() => {   Thread.Sleep(500); }); //1/w Sec  <br>    Task myTask2 = Task.Run(() => {   Thread.Sleep(2000); }); //2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };  <br>   Task.WaitAny(allTasks, 1200);                                                                                                                                                   |
+
+|     Metodos                        |     Descrição                                                                                                                                                                                                                 |
+|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|     Wait()                         |     Bloqueia o thread de chamada até que a tarefa   especificada conclua sua execução.                                                                                                                                        |
+|                                    |     Task myTask = Task.Run(() => {   Thread.Sleep(1000);}); //1 Sec  <br>   myTask.Wait();                                                                                                                                        |
+|     Wait     (milissegundos)       |     Bloqueia a execução de um thread de chamada até a   tarefa especificada terminar ou um intervalo de tempo limite decorrido.                                                                                               |
+|                                    |     Task myTask = Task.Run(() => {   Thread.Sleep(2000);}); //2 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(500);}); //1/2 Sec   <br>  myTask.Wait(1000);// wait for 1 sec  <br>   myTask2.Wait(1000);// wait for 1 sec    |
+|     WaitAll()                      |     Bloqueia a execução de um thread de chamada até   que todas as tarefas especificadas concluam sua execução. Todos os objetos de   tarefa devem ser referenciados em uma única matriz.                                     |
+|                                    |     Task myTask1 = Task.Run(() => {   Thread.Sleep(100); }); //1/10 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(500); }); //1/2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };  <br>   Task.WaitAll(allTasks);              |
+|     WaitAll     (milissegundos)    |     Bloqueia a execução de um thread de chamada até   que todas as tarefas especificadas terminem ou que um intervalo de tempo   limite termine.                                                                              |
+|                                    |     Task myTask1 = Task.Run(() => {   Thread.Sleep(500); }); //1/2 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(2000); }); //2 Sec   <br>  Task[] allTasks = { tsk1, tsk2 };   <br>  Task.WaitAll(allTasks, 1200);          |
+|     WaitAny()                      |     Bloqueia a execução de um thread de chamada até   que a qualquer  tarefa de uma coleção   de tarefas conclua sua execução.                                                                                                |
+|                                    |     Task myTask1 = Task.Run(() => {   Thread.Sleep(1000); }); //1 Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(500); }); //1/2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };   <br>  Task.WaitAny(allTasks);                |
+|     WaitAny (milissegundos)        |     Bloqueia a execução de um thread de chamada até   que qualquer tarefa de uma coleção de tarefas seja concluída ou que um   intervalo de tempo limite termine.                                                             |
+|                                    |     Task myTask1 = Task.Run(() => {   Thread.Sleep(500); }); //1/w Sec  <br>   Task myTask2 = Task.Run(() => {   Thread.Sleep(2000); }); //2 Sec  <br>   Task[] allTasks = { tsk1, tsk2 };  <br>   Task.WaitAny(allTasks, 1200);          ||
 
 
 É comum para uma operação assíncrona, na conclusão, invocar uma segunda operação e passar os dados para ela. Na biblioteca Task.Parallel, a mesma funcionalidade é fornecida por tarefas de continuação. Uma tarefa de continuação é uma tarefa assíncrona que é invocada por outra tarefa (conhecido como a antecedente), quando ela termina.
@@ -1568,8 +1580,9 @@ A seguir, estão quatro cenários principais:
 ### Parallel.Invoke
 
 Conforme discutido, as tarefas são abstrações que representam operações assíncronas executadas por threads. Embora sejam mais leves que os threads, às vezes você só precisa de uma abstração melhor para realizar esse tipo de trabalho multitarefa. É por isso que a Microsoft criou a classe Parallel. Esta classe faz parte do namespace System.Threading.Tasks. Esta classe possui três métodos estáticos, conforme descrito na tabela abaixo.
-|     Método     |     Descrição                                                                                                                                                                                                                                       |
-|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|     Método     |    Descrição               |
+|----------------|--------------------------------------------------------|
 |     For        |     Semelhante ao loop for, mas as iterações podem   ser executadas em paralelo. Existem 12 sobrecargas para esse método, algumas   delas aceitando um parâmetro ParallelOptions, outras usando ParallelLoopState   para controlar o loop.          |
 |     ForEach    |     Semelhante a um loop foreach, mas as iterações   podem ser executadas em paralelo. Existem 20 sobrecargas para esse método,   algumas delas aceitando um parâmetro ParallelOptions, outras usando   ParallelLoopState para controlar o loop.    |
 |     Invoke     |     Este método tentará executar as ações fornecidas   em paralelo. Existem duas sobrecargas para esse método, ambas aceitando uma   matriz de delegados Actions como execute. Uma das sobrecargas aceita um   parâmetro ParallelOptions            |
@@ -1732,7 +1745,7 @@ continuacao.Wait();
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/tsktsk.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/tsktsk.png" alt="Image" width="300px" />
 </p>
 
 O método tarefaFactory.ContinueWith executa e retorna uma nova tarefa quando o tarefaFactory concluir sua execução. Aqui o parâmetro antecedent do método ContinueWith é a referência de tarefaFactory. Esse antecedent pode ser utilizado no corpo de uma expressão lambda. Por exemplo, se tarefaFactory retornar um valor, usando antecedent o valor de retorno poderá ser usado no corpo de uma expressão lambda.
@@ -1766,7 +1779,7 @@ Console.WriteLine(continuacao.Result + " e Amanhã é " + tarefaB.Result);
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/thursday.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/thursday.png" alt="Image" width="400px" />
 </p>
 
 
@@ -1805,7 +1818,7 @@ tarefas[1].Start();
 continuation.Wait();
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/continuation.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/continuation.png" alt="Image" width="300px" />
 </p>
 
 
@@ -1842,14 +1855,17 @@ static void Metodos_ContinueWhenAll()
 ### TaskContinuationOption
 
 TaskContinuationOption é uma enumeração usada para especificar quando uma tarefa em uma cadeia contínua é executada. A seguir, estão algumas das enumerações mais comuns para TaskContinuationOption:
-|     Opções                   |     Descrição                                                                                                                                                                                         |
-|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+
+|     Opções                   |     Descrição                   |
+|------------------------------|---------------------------------|
 |     OnlyOnFaulted            |     Especifica que a tarefa de continuação deve ser   agendada apenas se seu antecedente lançou uma exceção não tratada.                                                                              |
 |     NotOnFaulted             |     Especifica que a tarefa de continuação deve ser   agendada se seu antecedente não lançar uma exceção não tratada.                                                                                 |
 |     OnlyOnCanceled           |     Especifica que a continuação deve ser agendada   apenas se seu antecedente foi cancelado. Uma tarefa será cancelada se sua   propriedade Task.Status após a conclusão for TaskStatus.Canceled.    |
 |     NotOnCanceled            |     Especifica que a tarefa de continuação deve ser   agendada se seu antecedente não tiver sido cancelado.                                                                                           |
 |     OnlyOnRanToCompletion    |     Especifica que a tarefa de continuação deve ser   agendada se seu antecedente for concluído.                                                                                                      |
 |     NotOnRanToCompletion     |     Especifica que a tarefa de continuação deve ser   agendada se seu antecedente não for executado até a conclusão.                                                                                  |
+                                                                                 |
 
 ```csharp
 Task<string> tsk1 = Task.Run(() =>
@@ -1872,7 +1888,7 @@ tsk2.Wait();
 No exemplo acima, o segundo parâmetro do método tsk1.ContinueWith (TaskContinuationOptions) foi especificado com OnlyOnFaulted, que diz que o tsk2 só pode ser executado se o tsk1 lançou uma exceção sem tratamento, caso contrário, ignorará a execução do tsk2.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/threwexception.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/exception.png" alt="Image" width="100%" />
 </p>
  
 Da mesma forma, podemos especificar TaskContinuationOptions com outras enumerações, ou seja, OnlyOnCanceled, NotOnFaulted, etc. A tarefa retornada não será agendada para execução até que a tarefa atual seja concluída. Se os critérios de continuação especificados por meio do parâmetro continuationOptions não forem atendidos, a tarefa de continuação será cancelada em vez de agendada. Dessa forma, você pode adicionar diferentes métodos de continuação que serão executados quando ocorrer uma exceção, a tarefa for cancelada ou a tarefa for concluída com êxito. O código abaixo mostra como fazer isso.
@@ -1976,7 +1992,7 @@ Task.WaitAll(listC.ToArray());
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/chamadas.png" alt="Image" width="400px" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/chamadas.png" alt="Image" width="200px" />
 </p>
  
 Ao usar as palavras-chaves async and await, lembre-se disso. Apenas agrupar todas as operações em uma tarefa e aguardá-las não fará com que seu aplicativo tenha um desempenho melhor. No entanto, poderia melhorar a capacidade de resposta, o que é muito importante nos aplicativos clientes.
@@ -2022,7 +2038,7 @@ for (int i = 0; i < 100; i++)
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/tipoderetorno.png" alt="Image" width="400px" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/tipoderetorno.png" alt="Image" width="500px" />
 </p>
  
 
@@ -2203,13 +2219,14 @@ No entanto, desde que o modo de acesso não sequencial tem de armazenar os dados
 ### PLINQ - Parallel Language Integrated Query
 
 PLINQ é a versão paralela do LINQ. Você pode usá-lo em objetos para potencialmente transformar uma consulta seqüencial em paralela sobre todos os tipos de dados. Isso significa que as consultas podem ser executadas em vários threads, particionando a fonte de dados em threads. Cada threadé executado em threads de trabalho separados em paralelo em vários processadores. Os métodos de extensão para usar o PLINQ são definidos na classe System.Linq.ParallelEnumerable. Versões paralelas de operadores LINQ, como Where, Select, SelectMany, GroupBy, Join, OrderBy, Skip e Take, podem ser usadas. Os seguintes métodos comuns para ajudar no paralelismo:
+
 |     Método             |     Descrição                                                          |
 |------------------------|------------------------------------------------------------------------|
-|     AsParallel ()      |     Divide a fonte de dados em threads em vários   threads             |
-|     AsSequential ()    |     Especifique que a consulta deve ser executada   sequencialmente    |
-|     AsOrdered ()       |     Especifique que a consulta deve preservar a ordem   dos dados      |
+|     AsParallel()      |     Divide a fonte de dados em threads em vários   threads             |
+|     AsSequential()    |     Especifique que a consulta deve ser executada   sequencialmente    |
+|     AsOrdered()       |     Especifique que a consulta deve preservar a ordem   dos dados      |
 |     AsUnordered()      |     a consulta não deve preservar a ordem dos dados                    |
-|     ForAll ()          |     Processa o resultado em paralelo                                   |
+|     ForAll()          |     Processa o resultado em paralelo                                   |
 
 O tempo de execução determina se faz sentido transformar sua consulta em paralela. Ao fazer isso, ele gera objetos Task e começa a executá-los. Se você deseja forçar o PLINQ a uma consulta paralela, pode usar o método WithExecutionMode e especificar que ele sempre deve executar a consulta em paralelo.
 
@@ -2279,12 +2296,14 @@ Da lista acima, o ConcurrentDictionary pode ser usado como uma coleção de uso 
 ### ```ConcurrentDictionary<TKey, T>```
 
 Um ConcurrentDictionary armazena pares de chave e valor de maneira segura para threads. Você pode usar métodos para adicionar e remover itens e atualizar itens no local, se existirem. Ao trabalhar com um ConcurrentDictionary, você tem métodos que podem adicionar, obter e atualizar itens atomicamente. Uma operação atômica significa que será iniciada e finalizada como uma única etapa sem que outros threads interfiram. A tabela abaixo mostra os métodos que você pode usar em um ConcurrentDictionary.
-|     Método         |     Descrição                                                                                                                                                                |
-|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     TryAdd         |      Se outro thread tentar   adicionar um novo valor de chave que já foi adicionado por outro thread, ele   ignora a iteração e move o controle para a próxima iteração.    |
+
+|     Método         |     Descrição                                                                                                         |
+|--------------------|-----------------------------------------------------------------------------------------------------------------------|
+|     TryAdd         |     Se outro thread tentar adicionar um novo valor de chave que já foi adicionado por outro thread, ele   ignora a iteração e move o controle para a próxima iteração.    |
 |     TryUpdate      |     Verifica se o valor atual é igual ao valor existente antes de   atualizá-lo.                                                                                             |
 |     AddOrUpdate    |     garante que um item seja adicionado se não estiver lá e atualizado   para um novo valor, se estiver.                                                                     |
 |     GetOrAdd       |     obtém o valor atual de um item, se estiver disponível; caso   contrário, ele adiciona o novo valor usando um método de fábrica.                                          |
+
 
 ```csharp
 var dict = new ConcurrentDictionary<string, int>();
@@ -2344,7 +2363,7 @@ foreach (var item in dic)
 Console.WriteLine("Program ran succussfully");
 ```
 
-**```BlockingCollection <T>```**
+### ```### BlockingCollection<T>```
 
 Esta coleção é segura para threads para adicionar e remover dados. A remoção de um item da coleção pode ser bloqueada até que os dados estejam disponíveis. A adição de dados é rápida, mas você pode definir um limite máximo. Se esse limite for atingido, a adição de um item bloqueará o thread de chamada até que haja espaço. BlockingCollection é, na realidade, um invólucro em torno de outros tipos de coleção. Se você não fornecer instruções específicas, ele usará o ConcurrentQueue por padrão.
 
@@ -2424,7 +2443,7 @@ Task read = Task.Run(() =>
 ```
 
 
-**```ConcurrentBag<T>```** 
+### ```ConcurrentBag<T>``` 
 
 Um ConcurrentBag é apenas um saco de itens. Permite duplicatas e não possui uma ordem específica. Os métodos importantes são Add, TryTake e TryPeek.
 
@@ -2460,7 +2479,7 @@ Task.Run(() =>
 
 Esse código exibe apenas 42 porque o outro valor é adicionado após o início da iteração sobre a bolsa.
 
-### ConcurrentQueue<T>
+### ```ConcurrentQueue<T>```
 
 Uma fila é uma coleção FIFO (primeiro a entrar, primeiro a sair). ConcurrentQueue oferece os métodos Enqueue e TryDequeue para adicionar e remover itens da coleção. Ele também possui um método TryPeek e implementa IEnumerable criando um instantâneo dos dados. A código abaixo mostra como usar um ConcurrentQueue.
 
@@ -2541,6 +2560,7 @@ A seguir iremos avaliar prós e contras de diferentes abordagens, começaremos c
 
 No exemplo abaixo, a fila genérica é usada para armazenar informações do pedido. Além disso, o método GetOrders é chamado na maneira de sincronização regular.
 
+```csharp
 private static void GetOrders(string custName, Queue<string> phoneOrders)
 {
     for (int i = 0; i < 3; i++)
@@ -2559,14 +2579,17 @@ foreach (var order in phoneOrders)
 {
     Console.WriteLine("Phone Order: {0}", order);
 }
+```
+
 
 Como o método GetOrders é chamado em sincronia ou um após o outro, a saída também é impressa de maneira semelhante (ou seja, primeiro Prakash e depois Aradhana).
  
 
-Fila regular com mais de um thread
+### Fila regular com mais de um thread
 
 Agora, vamos fazer a pequena alteração no código anterior, tornando-o assíncrono. Para isso, usamos uma tarefa que chamará GetOrders por dois threads diferentes.
 
+```csharp
 var phoneOrders = new Queue<string>();
 Task t1 = Task.Run(() => GetOrders("Prakash", phoneOrders));
 Task t2 = Task.Run(() => GetOrders("Aradhana", phoneOrders));
@@ -2576,15 +2599,18 @@ foreach (var order in phoneOrders)
 {
     Console.WriteLine("Phone Order: {0}", order);
 }
+```
+
 
 Ocorre uma exceção porque o método Enqueue da Fila não foi projetado para funcionar com mais de um thread paralelamente.O Multi-threading com a fila regular é imprevisível. Pode funcionar em alguns casos, mas se você tentar várias vezes, provavelmente receberá uma exceção, como acima.
  
  
 
-Fila regular com bloqueio manual e mais de um thread
+### Fila regular com bloqueio manual e mais de um thread
 
 A solução é ter algum tipo de sincronização de threads, manualmente ou fora da caixa. A seguir, vamos ver a maneira manual com uso da palavra-chave de lock. 
 
+```csharp
 static object lockObj = new object();
 private static void GetOrdersWithLock(string custName, Queue<string> phoneOrders)
 {
@@ -2608,13 +2634,16 @@ foreach (var order in phoneOrders)
 {
     Console.WriteLine("Phone Order: {0}", order);
 }
+```
+
 
 Portanto, não há exceção neste momento, depois de colocar o bloqueio no método Enqueue Mas e se o Enqueue for chamado várias vezes, você teria que usar a instrução lock em várias partes.
 
-ConcurrentQueue com mais de um thread
+### ConcurrentQueue com mais de um thread
 
 Como você pode ver, para gerenciar a simultaneidade, não precisamos mais de bloqueio manual. É mais útil em situações em que, em um ambiente multithread, estamos lidando com métodos de fila em vários locais; e, colocar o bloqueio manual em todo lugar pode tornando um código impossível de manter.
 
+```csharp
 private static void GetOrders(string custName, object phoneOrders)
 {
     for (int i = 0; i < 3; i++)
@@ -2638,6 +2667,8 @@ foreach (var order in phoneOrders)
 {
     Console.WriteLine("Phone Order: {0}", order);
 }
+```
+
 
 Os métodos mais usados do ConcurrentQueue são:
 - TryPeek: que buscará o elemento desde o início da fila sem removê-lo
@@ -2645,6 +2676,7 @@ Os métodos mais usados do ConcurrentQueue são:
 
 Eles definem o elemento excluído na variável out e retorna true, caso contrário, retorna false. Vamos dar uma olhada no código e como usá-lo.
 
+```csharp
 Console.WriteLine("Total orders before Dequeue/TryPeek are: {0}", phoneOrders.Count);
                 
 string myOrder;
@@ -2660,11 +2692,14 @@ else
 Console.WriteLine("Total orders after Dequeue/TryPeek are: {0}", phoneOrders.Count);
 
  
+```
 
-ConcurrentStack<T>
+
+### ```ConcurrentStack<T>```
 
 As implementações de ConcurrentStack são similares ao do ConcurrentQueue, com a diferença que  a coleção ConcurrentStack é uma pilha LIFO (último a entrar, primeiro a sair). O ConcurrentStack possui dois métodos importantes: Push e TryPop. Push é usado para adicionar um item à pilha; O TryPop tenta obter um item da pilha. Você nunca pode ter certeza se há itens na pilha porque vários threads podem estar acessando sua coleção ao mesmo tempo. Você também pode adicionar e remover vários itens de uma vez usando PushRange e TryPopRange. Quando você enumera a coleção, é tirado um instantâneo. O exemplo a seguir mostra como esses métodos funcionam.
 
+```csharp
 ConcurrentStack<int> stack = new ConcurrentStack<int>();
 stack.Push(42);
 int result;
@@ -2675,9 +2710,12 @@ int[] values = new int[2];
 stack.TryPopRange(values);
 foreach (int i in values)
     Console.WriteLine(i);
+```
+
 
 Uma impementação semelhante da ConcurrentQueue<T> que vimos em exemplo anterior. Primeiro, uma pilha é inicializada e preenchida com todos os valores inteiros entre um e um milhão. Todo valor é então retirado da pilha e somado. O processo continua até que uma exceção seja lançada quando a pilha estiver esgotada. Devemos esperar que o total final seja de 500.000.500.000. No entanto, estamos usando duas tarefas paralelas para processar a pilha e a pilha básica <T> não é segura para threads. Isso leva a condições de corrida e a um resultado incorreto ao usar um computador com mais de um núcleo de processador.
 
+```csharp
 IEnumerable<int> numbers = Enumerable.Range(1, 1000000);
 Stack<int> _stack = new Stack<int>(numbers);
 
@@ -2703,9 +2741,12 @@ Task task2 = Task.Run(() =>
 Task.WaitAll(task1, task2);
 
 Console.WriteLine("Total: {0}", _total);
+```
+
  
 Como no exemplo do artigo ConcurrentQueue <T>, você pode resolver esse problema com a instrução lock. No entanto, a classe ConcurrentStack <T> torna muito mais simples.
 
+```csharp
 IEnumerable<int> numbers = Enumerable.Range(1, 1000000);
 ConcurrentQueue<int> _queued = new ConcurrentQueue<int>(numbers);
 long _total = 0;
@@ -2730,20 +2771,24 @@ Task task2 = Task.Run(() =>
 Task.WaitAll(task1, task2);
 
 Console.WriteLine("Total: {0}", _total); // Total: 499933914565
+```
 
-Interface  IProducerConsumerCollection<T> 
+
+### ```Interface  IProducerConsumerCollection<T>```
 
 Define métodos para manipular coleções thread-safe destinadas ao uso de produtor/consumidor. Essa interface fornece uma representação unificada de coleções de produtor/consumidor para que abstrações de níveis mais altos, como o BlockingCollection<T>, possam usar a coleção como o mecanismo de armazenamento subjacente.
 
 Com exceção da classe ConcurrentDictionary, todas as classes de coleção simultânea implantadas pela Microsoft implementam a interface IProducerConsumerCollection. Essa interface requer uma classe que a implemente para fornecer os métodos abaixo:
-Método	Descrição
-CopyTo	Copia os elementos do objeto IProducerConsumerCollection em uma matriz, iniciando no local especificado.
-ToArray	Retorna uma nova matriz que contém todos os elementos no IProducerConsumerCollection.
-TryAdd	Tenta adicionar um objeto ao IProducerConsumerCollection.
-TryTake	Tenta remover e retornar um objeto do IProducerConsumerCollection.
+|     Método     |     Descrição                                  |
+|----------------|------------------------------------------------|
+|     CopyTo     |     Copia os elementos do objeto   IProducerConsumerCollection em uma matriz, iniciando no local especificado.    |
+|     ToArray    |     Retorna uma nova matriz que contém todos os   elementos no IProducerConsumerCollection.     |
+|     TryAdd     |     Tenta adicionar um objeto ao   IProducerConsumerCollection.          |
+|     TryTake    |     Tenta remover e retornar um objeto do   IProducerConsumerCollection.     |
 
 O exemplo a seguir mostra uma estrutura de dados de pilha que implementa a interface: 
 
+```csharp
 public class SafeStack<T> : IProducerConsumerCollection<T>
 {
     // Used for enforcing thread-safety
@@ -2842,10 +2887,11 @@ IProducerConsumerCollection<int> ipcc = (IProducerConsumerCollection<int>)stack;
 stack.Push(10); Console.WriteLine("Pushed 10");
 ipcc.TryAdd(20); Console.WriteLine("IPCC.TryAdded 20");
 stack.Push(15); Console.WriteLine("Pushed 15");
- 
+```
 
-Gerenciar multithreading 
-- Sincronizar recursos; implementar bloqueio; cancelar uma tarefa de execução longa; implementar métodos thread-safe para manipular condições de corrida
+
+## Gerenciar multithreading 
+- **Sincronizar recursos; implementar bloqueio; cancelar uma tarefa de execução longa; implementar métodos thread-safe para manipular condições de corrida**
 
 Embora o multithreading possa oferecer muitas vantagens, não é fácil escrever um aplicativo multithread. Podem ocorrer problemas quando threads diferentes acessam alguns dados compartilhados, tais como:
 - Não é tão fácil de seguir e entender.
@@ -2855,12 +2901,14 @@ Embora o multithreading possa oferecer muitas vantagens, não é fácil escrever
 
 Como afirmado anteriormente, um dos problemas mais comuns é chamado de condição de corrida. Isso acontece quando dois threads tentam atualizar os mesmos dados. O que deve acontecer quando ambos tentam mudar algo ao mesmo tempo? Para fazer isso funcionar com sucesso, é importante sincronizar recursos.
 
-SINCRONIZAÇÃO DE VARIÁVEIS NO MULTITHREADING
+### SINCRONIZAÇÃO DE VARIÁVEIS NO MULTITHREADING
 
 Em um ambiente multithreading, a mesma variável pode ser acessada por dois ou mais threads. Se a operação executada em uma variável compartilhada for atômica ou segura para threads, ela produzirá um resultado preciso. Se a operação não for atômica ou não for segura para threads, ela produzirá resultados imprecisos.
 
 Na operação atômica, apenas um único thread de cada vez pode executar uma única instrução e produzir resultados precisos; enquanto, em uma operação não atômica, mais de um thread está acessando e manipulando o valor de uma variável compartilhada, o que produz um resultado impreciso (por exemplo, se um thread está lendo um valor e o outro thread ao mesmo tempo está editando isto).
 
+
+```csharp
 int num = 0;
 int length = 500000;
 //Run on separate thread of threadpool
@@ -2878,45 +2926,47 @@ for (int i = 0; i < length; i++)
 }
 tsk.Wait();
 Console.WriteLine(num); //-6674 OU o OU 655
+```
 
 O trecho de código acima fornece resultados imprecisos porque dois threads estão acessando e manipulando o valor de "num" ao mesmo tempo. A declaração "num = num + 1;" é realmente uma combinação de mais de uma declaração; primeiro ele lerá o valor atual de "num", depois adiciona ou subtrai 1 do seu valor atual e o atribuirá a "num".
 
 Imagine se a Main thread leu o valor de num = 6, mas o outro thread leu o valor de num = 3. Quando a Main thread diminui o valor de "num", ela se torna 5. Mas o outro thread já leu o valor de num = 3; quando incrementado, o valor de num torna-se "4", o que é totalmente errado. Isso ocorre porque a operação não é atômica. Consiste em uma leitura e uma gravação que acontecem em momentos diferentes. É por isso que o acesso aos dados com os quais você trabalha precisa ser sincronizado, para que você possa prever com segurança como seus dados são afetados.
 
 As construções de sincronização podem ser divididas em quatro categorias:
-1.	Métodos de bloqueio simples
+1.	**Métodos de bloqueio simples**
 Eles aguardam a conclusão de outro thread ou o período de tempo decorrido. Os métodos são: 
-- Thread.Sleep
-- Thread.Join
-- Task.Wait/WaitAll
-2.	Construções de bloqueio (locks)
+     - **Thread.Sleep**
+     - **Thread.Join**
+     - **Task.Wait/WaitAll**
+2.	**Construções de bloqueio (locks)**
 Isso limita o número de threads que podem executar alguma atividade ou executar uma seção de código por vez. Construções de bloqueio exclusivas são as mais comuns - elas permitem apenas um thread de cada vez e permitem que os threads concorrentes acessem dados comuns sem interferir entre si. As construções de bloqueio exclusivas padrão são:
-- Palavra-chave lock 
-- Monitor (Enter/Exit)
-- Mutex 
-- SpinLock
+     - **Palavra-chave lock**
+     - **Monitor (Enter/Exit)**
+     - **Mutex**
+     - **SpinLock**
 As construções de bloqueio não-exclusivas são: 
-- Semaphore/SemaphoreSlim (introduced in Framework 4.0)
-- ReaderWriterLockSlim 
-3.	Construções de sinalização
+     - **Semaphore/SemaphoreSlim (introduced in Framework 4.0)**
+     - **ReaderWriterLockSlim**
+3.	**Construções de sinalização**
 Isso permite que um thread pause até receber uma notificação de outro thread, evitando a necessidade de pesquisas ineficientes. Existem dois dispositivos de sinalização comumente usados: 
-- EventWaitHandle (AutoResetEvent, ManualResetEvent)
-- Monitor (métodos Wait/Pulse/PulseAll) 
+     - **EventWaitHandle (AutoResetEvent, ManualResetEvent)**
+     - **Monitor (métodos Wait/Pulse/PulseAll)** 
 No Framework 4.0 apresenta as classes:
-- CountdownEvent 
-- Barrier
-4.	Construções de sincronização sem bloqueio
+     - **CountdownEvent** 
+     - **Barrier**
+4.	**Construções de sincronização sem bloqueio**
 Eles protegem o acesso a um campo comum, chamando as primitivas do processador. O CLR e o C# fornecem as seguintes construções sem bloqueio: 
-- Thread.MemoryBarrier, 
-- Thread.VolatileRead, 
-- Thread.VolatileWrite
-- Palavra-chave Volatile 
-- Interlock
+     - **Thread.MemoryBarrier**
+     - **Thread.VolatileRead**
+     - **Thread.VolatileWrite**
+     - **Palavra-chave Volatile**
+     - **Interlock**
 
-Dead Lock
+### Dead Lock
 
 Em um ambiente multithread, quando ocorre um deadlock pode ocorrer; ele congela o aplicativo porque duas ou mais atividades aguardam a conclusão uma da outra, fazendo com que nenhum deles seja concluído.
 
+```csharp
 //used as lock objects
 object thislockA = new object();
 object thislockB = new object();
@@ -2948,6 +2998,8 @@ Task tsk2 = Task.Run(() =>
 Task[] allTasks = { tsk1, tsk2 };
 Task.WaitAll(allTasks); // Wait for all tasks
 Console.WriteLine("Program executed succussfully");
+```
+
 
 Aqui está como o aplicativo ficou congelado.
 1.	Tsk1 adquire o bloqueio "thislockA".
@@ -2959,12 +3011,14 @@ Para impedir que um aplicativo congele, é importante usar uma declaração de l
 
 Abaixo iremos examinar brevemente as maneiras comuns de lidar com variáveis de sincronização em um ambiente multithread.
 
-MÉTODOS DE BLOQUEIO SIMPLES
+### MÉTODOS DE BLOQUEIO SIMPLES
 
-Join and Sleep
+### Join and Sleep
 
 Você pode esperar que outro thread termine chamando seu método Join. Por exemplo:
 
+
+```csharp
 static void Main(string[] args)
 {
     Thread t = new Thread(Go);
@@ -2977,13 +3031,19 @@ static void Go()
 {
     for (int i = 0; i < 1000; i++) Console.Write("y");
 }
+```
+
 
 Isso imprime "y" 1.000 vezes, seguido de "O tópico t terminou!" imediatamente depois. Você pode incluir um tempo limite ao chamar Join, em milissegundos ou como TimeSpan. Em seguida, retorna true se o thread terminou ou false se o tempo limite expirou.
 
+
+```csharp
 Thread.Sleep pausa o thread atual por um período especificado:
 
 Thread.Sleep(TimeSpan.FromHours(1));  // sleep for 1 hour
 Thread.Sleep(500);                     // sleep for 500 milliseconds
+```
+
 
 Enquanto aguarda um Sleep ou Join, um thread é bloqueado e, portanto, não consome recursos da CPU.
 
@@ -2991,14 +3051,16 @@ Thread.Sleep (0) renuncia imediatamente ao intervalo de tempo atual do thread, e
 
 O modo de Thread.Sleep(0) ou Thread.Yield() é ocasionalmente útil no código de produção para ajustes avançados de desempenho. Também é uma excelente ferramenta de diagnóstico para ajudar a descobrir problemas de segurança de threads: se inserir Thread.Yield() em qualquer lugar do seu código cria ou interrompe o programa, você quase certamente tem um erro.
 
-CONSTRUÇÕES DE BLOQUEIO
+### CONSTRUÇÕES DE BLOQUEIO
 
-Lock (objeto)
+### Lock (objeto)
 
 O Lock é uma palavra-chave em C#; impede que um thread execute o mesmo bloco de código que outro thread está executando. Esse bloco de código é chamado de código bloqueado. Portanto, se um thread tentar inserir um código bloqueado, ele aguardará até que o objeto seja liberado. A palavra-chave lock chama Enter no início do bloco e Exit no final do bloco. A melhor prática é usar a palavra-chave lock com um objeto particular ou com uma variável de objeto estático particular para proteger dados comuns a todas as instâncias.
 
 Ao aplicar um Lock o compilador traduz em uma chamada para System.Thread.Monitor. O exemplo abaixo mostra o uso do operador de Lock para corrigir o exemplo anterior.
 
+
+```csharp
 int num = 0;
 int length = 500000;
 object _lock = new object();
@@ -3019,15 +3081,17 @@ for (int i = 0; i < length; i++)
 }
 tsk.Wait();
 Console.WriteLine(num); //0
+```
 
-	Onde:
+
+**Onde:**
 - lock (_lock){...}: Impede que outros threads manipulem a memória compartilhada, ou seja, "n". Quando o controle sai do bloco, a memória compartilhada se torna utilizável para qualquer thread.
 - _lock: é a mesma variável usada em vários threads, notificando outros threads se alguém já o usou para bloquear um bloco de código.
 - Portanto, a memória compartilhada se torna segura para threads e o programa fornece um resultado preciso
 
 Após essa alteração, o programa sempre gera 0 porque o acesso à variável n agora está sincronizado. Não há como um thread alterar o valor enquanto o outro thread estiver trabalhando com ele. No entanto, também faz com que os threads sejam bloqueados enquanto eles aguardam um pelo outro. Isso pode causar problemas de desempenho e pode até levar a um impasse (deadlock).
 
-Monitor (métodos Enter/Exit)
+### Monitor (métodos Enter/Exit)
 
 A classe Monitor também garante que nenhum outro thread possa executar a mesma seção de código ou uma memória compartilhada até que seja executado pelo proprietário do bloqueio. Monitores são primitivas de sincronização usadas para sincronizar o acesso a objetos. Eles são implementados no .NET na classe System.Threading.Monitor. A classe Monitor é usada em conjunto com tipos de referência, não tipos de valor, para garantir que apenas um thread possa acessar esse objeto por vez. 
 
@@ -3035,10 +3099,14 @@ A razão para não se adotar objetos de valor é que eles são copiados (boxed) 
 
 A melhor prática para lidar com bloqueios é criando um objeto de referência que é privado para a classe e que será usado apenas para esse fim. Um objeto público pode ser usado por outros threads para adquirir um bloqueio sem que seu código saiba. Se você precisar lidar com código legado ou procurar amostras na Internet, poderá encontrar um código que esteja bloqueado utilzando o “this” como objeto de referência. O código fica assim:
 
+```csharp
 lock (this) { // Code updating some shared data}
+```
+
 
 Embora esse seja um snippet de código C# perfeitamente válido e, de fato, adquire e libera um bloqueio no objeto atual, esse código possui um erro latente que pode se manifestar a qualquer momento. Isso porque a  variável  “this” pode ser usada por outro código para criar um bloqueio, causando conflitos. Veja o seguinte trecho de código:
 
+```csharp
 public class LockThisBadSample
 {
     public void OneMethod()
@@ -3062,6 +3130,8 @@ public class UsingTheLockedObject
     }
 }
 
+```
+
 Como você pode ver, AnotherMethod adquire um bloqueio no lockObject, que é essa referência dentro da chamada OneMethod. Como você não tem controle sobre todo o código que gostaria de adquirir bloqueios nos objetos, isso pode facilmente levar a conflitos. A lição aqui é evitar o lock (this), mesmo que você veja exemplos online usando esse tipo de programação, e o MSDN não é uma exceção.
 
 Pelo mesmo motivo, você não deve bloquear uma string. Devido à internação de seqüências de caracteres (o processo no qual o compilador cria um objeto para várias seqüências de caracteres que possuem o mesmo conteúdo), você pode estar subitamente solicitando um bloqueio em um objeto usado em vários locais.
@@ -3072,14 +3142,17 @@ Em geral, evite bloquear um tipo público ou instâncias fora do controle do seu
 - lock (“myLock”) é um problema porque qualquer outro código no processo que use a mesma sequência compartilhará o mesmo bloqueio.
 
 A classe expõe apenas métodos estáticos que tomam como primeiro parâmetro o objeto no qual você deseja bloquear. A qualquer momento, no máximo, um thread pode colocar um bloqueio (lock) em um objeto chamando o método estático Monitor.Enter. Se outro thread chamar o Monitor.Enter antes do primeiro thread chamado Monitor.Exit, esse segundo thread será bloqueado até o primeiro thread chamar Monitor.Exit. No .NET, todos os objetos têm um campo que contém uma referência ao thread que adquiriu um bloqueio no objeto, uma lista pronta com todos os threads que desejam adquirir o bloqueio e uma lista de espera com todos os threads aguardando o objeto obter uma notificação através dos métodos Pulse ou PulseAll. A classe expõe vários métodos estáticos, alguns dos quais estão listados na tabela abaixo
-Método	Descrição
-Enter	Adquire um bloqueio exclusivo em um objeto especificado. Se o bloqueio já foi adquirido por outro thread, o thread atual será colocado na fila de espera e bloqueará sua execução até que o thread que possui o objeto libere o bloqueio.
-Exit	Libera um bloqueio exclusivo no objeto especificado.
-IsEntered	Retorna true se o thread atual mantém o bloqueio no objeto especificado. Este método foi introduzido no .NET 4.5.
-TryEnter	Tenta adquirir um bloqueio exclusivo no objeto especificado. Este método possui seis sobrecargas, permitindo que você especifique um tempo limite também.
+
+|     Método       |     Descrição                                        |
+|------------------|------------------------------|
+|     Enter        |     Adquire um bloqueio exclusivo em um objeto   especificado. Se o bloqueio já foi adquirido por outro thread, o thread atual   será colocado na fila de espera e bloqueará sua execução até que o thread que   possui o objeto libere o bloqueio.    |
+|     Exit         |     Libera um bloqueio exclusivo no objeto   especificado.                                                                                                                                                                                             |
+|     IsEntered    |     Retorna true se o thread atual mantém o bloqueio   no objeto especificado. Este método foi introduzido no .NET 4.5.                                                                                                                                |
+|     TryEnter     |     Tenta adquirir um bloqueio exclusivo no objeto   especificado. Este método possui seis sobrecargas, permitindo que você   especifique um tempo limite também.                                                                                      |
 
 A linguagem C # fornece uma instrução lock como um atalho para o Monitor. O exemplo anterior poderia ter sido usado o Monitor da seguinte forma:
 
+```csharp
 object _lock = new object();
 
 for (int i = 0; i < length; i++)
@@ -3097,17 +3170,20 @@ for (int i = 0; i < length; i++)
         Monitor.Exit(_lock);
     }
 }
-	Onde:
+```
+
+**Onde**:
 - O método Monitor.Enter ou Monitor.TryEnter é usado para bloquear um bloco de código para outros threads e impedir a execução de outros threads.
 - O método Monitor.Exit é usado para desbloquear o código bloqueado para outro thread e permitir que outros threads o executem.
 - Ao utilizar o try/catch, você garante que, mesmo que o código gere uma exceção, o bloqueio ainda seja liberado, resolvendo prblemas de deadlock. 
 
-Mutex
+### Mutex
 
 As duas principais construções exclusivas de bloqueio são lock/Monitores e Mutex. Dos dois, a construção de lock/Monitores é mais rápida e mais conveniente, mas garantem a segurança apenas dos threads que é gerada por um aplicativo e não tem controle sobre os threads provenientes de fora de um aplicativo. O Mutex, no entanto, tem um nicho em que seu bloqueio pode abranger aplicativos em diferentes processos no computador. Em outras palavras, o Mutex pode ser de todo o computador e de todo o aplicativo. Adquirir e liberar um Mutex sem assistência leva alguns microssegundos - cerca de 50 vezes mais lento que um lock. 
 
 Com uma classe Mutex, você chama o método WaitOne para bloquear e ReleaseMutex para desbloquear. Fechar ou descartar um Mutex o libera automaticamente. Assim como na instrução lock, um Mutex pode ser liberado apenas a partir do mesmo thread que o obteve. Um uso comum para um Mutex entre processos é garantir que apenas uma instância de um programa possa ser executada por vez. Aqui está como é feito:
 
+```csharp
 static Mutex m1 = new Mutex(true, "Questpond");
 
 static void Main(string[] args)
@@ -3133,6 +3209,8 @@ static bool IsInstance()
     else
         return true;
 }
+```
+
 
 No código acima, criamos uma função booleana chamada "IsInstance", que verifica se alguma outra instância está em execução ou não, e que alcançamos o uso da função booleana "WaitOne" que bloqueia a atual unidade de thread que o manipulador recebe o sinal. Aqui em nossa demonstração, o WaitOne espera por 5 segundos para receber o sinal do cabo de espera, se nenhum sinal for recebido até 5 segundos, ele retornará automaticamente falso. Se for um novo thread, ele retornará automaticamente true. Para ver o cenário em tempo real, siga estas etapas.
 1.	Crie o código fonte completo
@@ -3141,9 +3219,14 @@ No código acima, criamos uma função booleana chamada "IsInstance", que verifi
 4.	Não feche o exe anterior e abra mais 2 ou 3 exe.
 
 A primeira linha de comando aberta exibirá a mensagem como: Nova instância criada Todas as outras linhas de comando abertas exibirão mensagens como: Instância já adquirida
- 
 
-Estrutura SpinLock
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.mutex/MCSDcert.png" alt="Image" width="350px" />
+</p>
+
+
+
+### Estrutura SpinLock
 
 A estrutura System.Threading.SpinLock, como Monitor, concede acesso exclusivo a um recurso compartilhado com base na disponibilidade de um bloqueio. Quando SpinLock tenta adquirir um bloqueio que não está disponível, ele aguarda em um loop, verificando repetidamente até o bloqueio ficar disponível.
 
@@ -3154,6 +3237,7 @@ Usar um SpinLock é como usar um lock/Monitor comum, exceto:
 
 Outra diferença é que, quando você chama Enter, deve seguir o padrão robusto de fornecer um argumento gotLock (que quase sempre é feito dentro de um bloco try/finally). Aqui está um exemplo:
 
+```csharp
 SpinLock sl = new SpinLock();
 
 StringBuilder sb = new StringBuilder();
@@ -3187,15 +3271,18 @@ Parallel.Invoke(action, action, action);
 Console.WriteLine("sb.Length = {0} (should be 30000)", sb.Length);
 Console.WriteLine("number of occurrences of '5' in sb: {0} (should be 3000)",
     sb.ToString().Where(c => (c == '5')).Count());
+```
+
 
 Assim como ocorre com um bloqueio comum, o gotLock será falso após chamar Enter se (e somente se) o método Enter lançar uma exceção e o bloqueio não tiver sido realizado. Isso acontece em cenários muito raros (como Abort ser chamado no thread ou saída de OutOfMemoryException) e permite saber com segurança se deve chamar Exit posteriormente. O SpinLock também fornece um método TryEnter que aceita um tempo limite.
 
 Um SpinLock faz mais sentido ao escrever suas próprias construções de sincronização reutilizáveis. Mesmo assim, um spinlock não é tão útil quanto parece. Ainda limita a simultaneidade. E desperdiça tempo de CPU sem fazer nada útil. Freqüentemente, uma escolha melhor é passar parte desse tempo fazendo algo especulativo - com a ajuda do SpinWait.
 
-Estrutura SpinWait
+### Estrutura SpinWait
 
- A estrutura System.Threading.SpinWait oferece suporte para espera baseada em rotação. Você pode usá-la quando um thread tiver de esperar pela sinalização de um evento ou por uma condição específica. No entanto, quando o tempo de espera real for menor do que o tempo necessário, use um identificador de espera ou bloqueie o thread. Usando o SpinWait, você pode especificar um curto período de tempo para girar enquanto espera e, em seguida, gerar (por exemplo, aguardando ou em espera) somente se a condição não for atendida no tempo especificado.
+A estrutura System.Threading.SpinWait oferece suporte para espera baseada em rotação. Você pode usá-la quando um thread tiver de esperar pela sinalização de um evento ou por uma condição específica. No entanto, quando o tempo de espera real for menor do que o tempo necessário, use um identificador de espera ou bloqueie o thread. Usando o SpinWait, você pode especificar um curto período de tempo para girar enquanto espera e, em seguida, gerar (por exemplo, aguardando ou em espera) somente se a condição não for atendida no tempo especificado.
 
+```csharp
 bool someBoolean = false;
 int numYields = 0;
 
@@ -3225,8 +3312,10 @@ Task t2 = Task.Factory.StartNew(() =>
 
 // Wait for tasks to complete
 Task.WaitAll(t1, t2);
+```
 
-Semaphore
+
+### Semaphore
 
 Um semáforo é como uma boate: tem uma certa capacidade, imposta por um segurança. Quando estiver cheio, não haverá mais pessoas entrando e uma fila se acumulará do lado de fora. Em seguida, para cada pessoa que sai, uma pessoa entra no início da fila. O construtor exige um mínimo de dois argumentos: o número de vagas atualmente disponíveis na boate e a capacidade total do clube.
 
@@ -3234,6 +3323,7 @@ Um semáforo com capacidade de um é semelhante a um Mutex ou lock, exceto que o
 
 Um semáforo pode ser chamado de uma versão avançada do Mutex com recursos adicionais. O semáforo também nos ajuda a trabalhar com threads externos e identificar se um aplicativo é adquirido por um thread externo ou não. Mas, diferentemente do Mutex, o Semaphore permite que um ou mais threads entrem para executar sua tarefa com segurança de thread. Melhor característica do semáforo que podemos limitar o número de threads a inserir.
 
+```csharp
 static Semaphore s1 = new Semaphore(2, 2, "SemaphoreQuestpond");
 
 static void Main(string[] args)
@@ -3257,6 +3347,8 @@ static bool IsInstance()
     else
         return true;
 }
+```
+
 
 Como você viu no código acima, criamos um limite de 2 threads para o objeto semáforo "s1" com o nome "SemaphoreQuestpond". Agora examinaremos o exemplo acima se o semáforo nos permite passar dois threads externos ao mesmo tempo, mantendo a segurança do thread.
 1.	Primeiro crie o código fonte completo
@@ -3264,15 +3356,21 @@ Como você viu no código acima, criamos um limite de 2 threads para o objeto se
 3.	Sem fechar o arquivo exe do arquivo de comando, clique no arquivo exe novamente
 
 As duas primeiras linhas de comando abertas exibirão a mensagem como: Nova instância criada Todas as outras linhas de comando abertas exibirão mensagens como: Instância já adquirida.
- 
 
-SemaphoreSlim
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/semaphore.png" alt="Image" width="100%" />
+</p>
+
+
+### SemaphoreSlim
 
 Esta é ujma versão da classe Semaphore (introduzida no Framework 4.0 ) que foi otimizado para atender às demandas de baixa latência da programação paralela. Também é útil no multithreading tradicional, pois permite especificar um token de cancelamento ao aguardar. No entanto, ele não pode ser usado para sinalização interprocessos. O semáforo incorre em aproximadamente 1 microssegundo na chamada WaitOne ou Release; O SemaphoreSlim incorre em cerca de um quarto disso.
 
 SemaphoreSlim é uma versão avançada do Monitor. O SemaphoreSlim garante a segurança do thread com threads internos mas permite-nos passar um ou mais threads para executar sua tarefa. O SemaphoreSlim também fornece um limite avançado, no qual você pode limitar o número de threads para uma execução.
 
 Os semáforos podem ser úteis para limitar a simultaneidade, impedindo que muitos threads executem uma parte específica do código de uma só vez. No exemplo a seguir, cinco threads tentam entrar em uma boate que permite apenas três threads ao mesmo tempo:
+
+```csharp
 
 static SemaphoreSlim _sem = new SemaphoreSlim(3);    // Capacity of 3
 
@@ -3292,10 +3390,12 @@ static void Enter(object id)
     Console.WriteLine(id + " is leaving");       // a time.
     _sem.Release();
 }
+```
+
 
 Se a instrução Sleep estivesse executando E/S de disco intensivas, o SemaphoreSlim melhoraria o desempenho geral, limitando a atividade simultânea excessiva do disco rígido. Um SemaphoreSlim, se nomeado, pode abranger processos da mesma maneira que um Mutex.
 
-Classe ReaderWriterLockSlim
+### Classe ReaderWriterLockSlim
 
 O problema com  a classe efetivamente descontinuada ReaderWriterLock está na sua implementação. Vários especialistas criticaram essa técnica e descobriram que, fora de cenários limitados, na verdade, é muito mais lenta que o método Monitor.Enter usado para obter um bloqueio exclusivo. O ReaderWriterLock dá maior prioridade aos threads do leitor do que os gravadores. Assim em cenários que tiver muitos leitores e apenas alguns escritores faz sentido utilizar o ReaderWriterLock. Mas e se você tiver escritores iguais ou mais, o processo de favorecer os leitores faz com que os threads dos escritores enfileirem e demorem muito tempo para serem concluídos.
 
@@ -3303,6 +3403,7 @@ Para resolver esses problemas relacionados à classe ReaderWriterLock, o .Net Fr
 
 No código a seguir, três threads continuamente enumeram uma lista, enquanto outros dois threads acrescentam um número aleatório à lista a cada segundo. Um bloqueio de leitura protege os leitores da lista e um bloqueio de gravação protege os gravadores da lista:
 
+```csharp
 static ReaderWriterLockSlim rw = new ReaderWriterLockSlim();
 static List<int> items = new List<int>();
 static Random rand = new Random();
@@ -3342,27 +3443,31 @@ static int GetRandNum(int max)
     lock (rand)
         return rand.Next(max);
 }
+```
 
 Quando comparado a um bloqueio comum (Monitor.Enter/Exit), o ReaderWriterLockSlim é duas vezes mais lento.
 
-CONSTRUÇÕES DE SINALIZAÇÃO
+### CONSTRUÇÕES DE SINALIZAÇÃO
 
 Sinalização é quando um thread aguarda até receber notificação de outro. 
 
-Classes EventWaitHandle
+### Classes EventWaitHandle
 
 A classe System.Threading.EventWaitHandle representa um evento de sincronização de thread. Um evento de sincronização pode estar em um estado não sinalizado ou sinalizado. Quando o estado de um evento não é sinalizado, um thread que chama a sobrecarga WaitOne do evento é bloqueado até que um evento seja sinalizado. O método EventWaitHandle.Set define o estado de um evento como sinalizado. EventWaitHandle é definido no namespace System.Threading e a tabela abaixo  lista os métodos mais comuns.
-Método	Descrição
-EventWaitHandle	Construtor. Este método possui quatro sobrecargas diferentes. No mínimo, você precisa especificar se o evento deve ser sinalizado e se o evento deve ser redefinido manual ou automaticamente usando a enumeração EventResetMode.
-Dispose	Este é o método da interface IDisposable. Você precisa chamar esse método para garantir que os recursos do SO sejam liberados quando esse objeto não for mais necessário.
-Reset	Define o estado do evento para um estado sem sinal, causando o bloqueio de threads.
-Set	Define o estado do evento para o estado sinalizado. Um ou mais threads em espera poderão continuar. Se o evento foi criado como redefinição automática, apenas um thread será ativado para chamar WaitOne sem ser bloqueado. Ou se houver threads já bloqueados como resultado de uma chamada para WaitOne, apenas um thread será desbloqueado e o evento será novamente sem sinal até que o método Set seja chamado novamente. Se o evento foi criado como ManualReset, o evento será sinalizado até que Reset seja chamado nesse evento.
-WaitOne	Bloqueia o thread atual se o evento não tiver sinal. Quando esse evento é sinalizado, se ele foi criado como redefinição automática, ele desbloqueia o thread e redefine o evento no estado não sinalizado.
+
+|     Método             |     Descrição                   |
+|------------------------|--------------------------------|
+|     EventWaitHandle    |     Construtor. Este método possui quatro sobrecargas   diferentes. No mínimo, você precisa especificar se o evento deve ser   sinalizado e se o evento deve ser redefinido manual ou automaticamente usando   a enumeração EventResetMode.                |
+|     Dispose            |     Este é o método da interface IDisposable. Você   precisa chamar esse método para garantir que os recursos do SO sejam   liberados quando esse objeto não for mais necessário.                                                             |
+|     Reset              |     Define o estado do evento para um estado sem   sinal, causando o bloqueio de threads.                                     |
+|     Set                |     Define o estado do evento para o estado   sinalizado. Um ou mais threads em espera poderão continuar. Se o evento foi   criado como redefinição automática, apenas um thread será ativado para chamar   WaitOne sem ser bloqueado. Ou se houver threads já bloqueados como resultado   de uma chamada para WaitOne, apenas um thread será desbloqueado e o evento   será novamente sem sinal até que o método Set seja chamado novamente. Se o evento   foi criado como ManualReset, o evento será sinalizado até que Reset seja   chamado nesse evento.    |
+|     WaitOne            |     Bloqueia o thread atual se o evento não tiver   sinal. Quando esse evento é sinalizado, se ele foi criado como redefinição   automática, ele desbloqueia o thread e redefine o evento no estado não   sinalizado.      |
 
 No Windows, você pode usar EventWaitHandle para a sincronização entre processos. Para fazer isso, crie uma instância EventWaitHandle que representa um evento de sincronização do sistema nomeado usando um dos construtores EventWaitHandle que especificam um nome ou o método EventWaitHandle.OpenExisting.
 
 Aqui está um exemplo de uso desta classe. E, para ser mais preciso, é possível ver como corrigir a solução do conjunto de threads para garantir que você não esteja tentando ler o resultado do cálculo antes que o cálculo seja realmente concluído. O método original seria assim:
 
+```csharp
 static double ReadDataFromIO()
 {
     // We are simulating an I/O by putting the current thread to sleep. 
@@ -3396,9 +3501,11 @@ static void RunInThreadPool()
     // Print the result
     Console.WriteLine("The result is {0}", result);
 }
+```
 
 Uma possível solução usando sinalização é semelhante a esta:
 
+```csharp
 static void RunInThreadPoolWithEvents()
 {
     double result = 0d;
@@ -3419,6 +3526,7 @@ static void RunInThreadPoolWithEvents()
     // Print the result
     Console.WriteLine("The result is {0}", result);
 }
+```
 
 O código anterior faz o seguinte:
 1.	O código primeiro cria um objeto EventWaitHandle no estado não sinalizado.
@@ -3427,23 +3535,25 @@ O código anterior faz o seguinte:
 4.	Após o retorno do segundo método, é necessário aguardar o primeiro cálculo, aguardando a sinalização do evento.
 5.	Quando você recebe o sinal, sabe que possui o resultado, para que possa calcular o resultado final e mostrá-lo.
 
-Criando um EventWaitHandle de processo cruzado
+### riando um EventWaitHandle de processo cruzado
 
 O construtor EventWaitHandle permite que um EventWaitHandle "nomeado" seja criado, capaz de operar em vários processos. O nome é simplesmente uma string e pode ser qualquer valor que não entre em conflito acidentalmente com o de outra pessoa! Se o nome já estiver em uso no computador, você obterá uma referência ao mesmo EventWaitHandle subjacente; caso contrário, o sistema operacional cria um novo. Aqui está um exemplo:
 
+```csharp
 EventWaitHandle wh = new EventWaitHandle(false, EventResetMode.AutoReset,"MyCompany.MyApp.SomeName");
+```
 
 Se dois aplicativos executassem esse código, eles poderiam sinalizar um ao outro: o identificador de espera funcionaria em todos os threads nos dois processos.
 
-AutoResetEvent, ManualResetEvent e ManualResetEventSlim
+### AutoResetEvent, ManualResetEvent e ManualResetEventSlim
 
 O .NET fornece duas classes que herdam de EventWaitHandle: AutoResetEvent e ManualResetEvent. Ambas as classes têm apenas um construtor e nenhum método ou propriedade própria definida. Nos dois casos, o construtor utiliza um parâmetro booleano que especifica se o evento é sinalizado inicialmente. O comportamento de um EventWaitHandle que foi assinalado depende de seu modo de redefinição:
-- EventResetMode.AutoReset: com este sinalizador o EventWaitHandle é redefinido, volta automaticamente para sem sinal, após liberar um único thread em espera (ser sinalizado) , exatamente como o método Monitor.Pulse. É como uma roleta/catraca/pedágio que permite que apenas um thread de cada vez seja sinalizado. 
-- EventResetMode.ManualReset: com este sinalizador o EventWaitHandle permanece sinalizado até que seu método Reset seja chamado. É como um portão que é fechado até ser sinalizado e então permanece aberto até que alguém o feche. ManualResetEvent pode ser descrito como uma mangueira de água, uma vez aberta, ela deixa tudo passar até que você a feche.
-- System.Threading.ManualResetEventSlim: é uma alternativa leve para ManualResetEvent.
+- **EventResetMode.AutoReset**: com este sinalizador o EventWaitHandle é redefinido, volta automaticamente para sem sinal, após liberar um único thread em espera (ser sinalizado) , exatamente como o método Monitor.Pulse. É como uma roleta/catraca/pedágio que permite que apenas um thread de cada vez seja sinalizado. 
+- **EventResetMode.ManualReset**: com este sinalizador o EventWaitHandle permanece sinalizado até que seu método Reset seja chamado. É como um portão que é fechado até ser sinalizado e então permanece aberto até que alguém o feche. ManualResetEvent pode ser descrito como uma mangueira de água, uma vez aberta, ela deixa tudo passar até que você a feche.
+- **System.Threading.ManualResetEventSlim**: é uma alternativa leve para ManualResetEvent.
 
 
-AutoResetEvent
+### AutoResetEvent
 
 Um AutoResetEvent é como uma catraca de ticket: a inserção de um ticket permite que exatamente uma pessoa passe. O "Auto" no nome da classe refere-se ao fato de que uma catraca aberta é fechada automaticamente ou "redefinida" depois que alguém avança, um tíquete é inserido chamando o método Set. Quando um thread atinge WaitOne(),bloqueia a catraca, e espera até que outras chamadas de thread sejam definidas(). O AutoResetEvent (catraca) é redefinido automaticamente quando o thread em espera observa que o evento é sinalizado (definido). 
 
@@ -3451,14 +3561,19 @@ Além de conveniente, se você estiver reutilizando o evento várias vezes, ele 
 
 O AutoResetEvent permite que os threads se comuniquem entre si sinalizando. Normalmente, essa comunicação diz respeito a um recurso ao qual os threads precisam de acesso exclusivo. Você pode criar um AutoResetEvent de duas maneiras. O primeiro é via seu construtor:
 
+```csharp
 var auto = new AutoResetEvent(false);
+```
 
 Podemos controlar o estado inicial de um AutoResetEvent inserindo um valor booleano no construtor. Passar true para o construtor é equivalente a chamar imediatamente Set nele. A segunda maneira de criar um AutoResetEvent é a seguinte:
 
+```csharp
 var auto = new EventWaitHandle(false, EventResetMode.AutoReset);
+```
 
 O AutoResetEvent também pode ser usado com o método estático: WaitAll () e WaitAny (). A seguir um aplicativo de console simples para demonstrar esta classe.
 
+```csharp
 public class Process
 {
     AutoResetEvent auto;
@@ -3492,18 +3607,21 @@ public class Process
         }
     }
 }
+```
+
 Se Set for chamado quando nenhum thread estiver aguardando, o identificador permanecerá aberto pelo tempo necessário até que algum thread chame WaitOne. Esse comportamento ajuda a evitar uma condição de corrida entre um cabeçalho da catraca e um thread que insere um ticket. No entanto, chamar Set repetidamente em uma catraca na qual ninguém está esperando não permite que todos possam entrar de uma vez: apenas uma pessoa seguinte é liberada e os ingressos extras são "desperdiçados".
 
 A redefinição de chamada em um AutoResetEvent fecha a catraca (caso esteja aberta) sem esperar ou bloquear.
 
 WaitOne aceita um parâmetro opcional de tempo limite, retornando false se a espera terminar devido a um tempo limite em vez de obter o sinal. Chamar o WaitOne com um tempo limite de 0 testa se um identificador de espera está "aberto", sem bloquear o chamador. Porém, lembre-se de que isso redefine o AutoResetEvent, se estiver aberto.
 
-Sinalização AutoResetEvent bidirecional
+### Sinalização AutoResetEvent bidirecional
 
 Digamos que queremos que o thread principal sinalize um thread de trabalho três vezes seguidas. Se o thread principal simplesmente chamar Conjunto em uma alça de espera várias vezes em rápida sucessão, o segundo ou terceiro sinal poderá se perder, pois o trabalhador pode demorar para processar cada sinal.
 
 A solução é que o thread principal aguarde até que o trabalhador esteja pronto antes de sinalizá-lo. Isso pode ser feito com outro AutoResetEvent, da seguinte maneira:
 
+```csharp
 static EventWaitHandle _ready = new AutoResetEvent(false);
 static EventWaitHandle _go = new AutoResetEvent(false);
 static readonly object _locker = new object();
@@ -3540,10 +3658,12 @@ static void Work()
         }
     }
 }
+```
+
 
 Aqui, estamos usando uma mensagem nula para indicar que o trabalhador deve terminar. Com threads que funcionam indefinidamente, é importante ter uma estratégia de saída!
 
-Fila produtor/consumidor AutoResetEvent
+### Fila produtor/consumidor AutoResetEvent
 
 Uma fila de produtor / consumidor é um requisito comum no thread. Eis como funciona:
 - Uma fila é configurada para descrever itens de trabalho - ou dados nos quais o trabalho é executado.
@@ -3556,6 +3676,7 @@ Uma fila de produtor/consumidor normalmente mantém itens de dados nos quais (a 
 
 No exemplo abaixo, usamos um único AutoResetEvent para sinalizar um trabalhador, que aguarda quando a tarefa fica sem tarefas (em outras palavras, quando a fila está vazia). Encerramos o trabalhador enfileirando uma tarefa nula:
 
+```csharp
 class ProducerConsumerQueue : IDisposable
 {
     EventWaitHandle _wh = new AutoResetEvent(false);
@@ -3602,22 +3723,31 @@ class ProducerConsumerQueue : IDisposable
         }
     }
 }
+```
+
 
 Para garantir a segurança do thread, usamos um bloqueio para proteger o acesso à coleção Fila <string>. Também encerramos explicitamente a alça de espera em nosso método Dispose, pois poderíamos criar e destruir muitas instâncias dessa classe na vida útil do aplicativo. Aqui está um método principal para testar a fila:
 
+```csharp
 using (ProducerConsumerQueue q = new ProducerConsumerQueue())
 {
     q.EnqueueTask("Hello");
     for (int i = 0; i < 10; i++) q.EnqueueTask("Say " + i);
     q.EnqueueTask("Goodbye!");
 }
+```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/producerconsumerqueue.png" alt="Image" width="400px" />
+</p>
+
  
 
 Depois de terminar com uma WaitHandles, você pode chamar o método Close para liberar o recurso do sistema operacional. Como alternativa, você pode simplesmente eliminar todas as referências à WaitHandles e permitir que o coletor de lixo faça o trabalho para você algum tempo depois (as WaitHandles implementam o padrão de descarte pelo qual o finalizador chama Close). Esse é um dos poucos cenários em que a confiança nesse backup é aceitável, porque os identificadores de espera têm uma carga leve do sistema operacional (delegados assíncronos contam exatamente com esse mecanismo para liberar o identificador de espera do IAsyncResult). Os identificadores de espera são liberados automaticamente quando um domínio de aplicativo é descarregado.
 
 O Framework 4.0 fornece uma nova classe chamada BlockingCollection <T> que implementa a funcionalidade de uma fila de produtores / consumidores. Nossa fila de produtor/consumidor gravada manualmente ainda é valiosa - não apenas para ilustrar o AutoResetEvent e a segurança de threads, mas também como base para estruturas mais sofisticadas. Por exemplo, se desejássemos uma fila de bloqueio limitada (limitando o número de tarefas na fila) e também desejássemos oferecer suporte ao cancelamento (e remoção) de itens de trabalho na fila, nosso código forneceria um excelente ponto de partida. 
 
-ManualResetEvent
+### ManualResetEvent
 
 ManualResetEvent permite que os threads se comuniquem entre si através de sinalização. Normalmente, essa comunicação diz respeito a uma tarefa que um thread deve concluir antes que outros threads possam prosseguir. É como um portão que permite mais de um de cada vez. Quando um thread atinge WaitOne (), ele espera até que outro thread chame Set ().
 
@@ -3627,6 +3757,7 @@ Quando um thread inicia uma atividade que deve ser concluída antes que outros t
 
 Depois de sinalizado, ManualResetEvent permanece sinalizado até que seja redefinido manualmente. Ou seja, as chamadas para WaitOne () retornam imediatamente. Como AutoResetEvent, podemos controlar o estado inicial do ManualResetEvent, inserindo um valor booleano no construtor, true se o estado inicial for sinalizado e false, caso contrário. ManualResetEvent também pode ser usado com os métodos estáticos: WaitAll () e WaitAny (). A seguir um aplicativo de console simples para demonstrar esta classe.
 
+```csharp
 class MyThread
 {
     public Thread th;
@@ -3663,17 +3794,20 @@ myThread = new MyThread("Event Thread 2", evtObj);
 evtObj.WaitOne();
 Console.WriteLine("Main thread received second event.");
 Console.Read();
+```
 
-ManualResetEventSlim
+### ManualResetEventSlim
 
 No Framework 4.0, há outra versão do ManualResetEvent chamada ManualResetEventSlim. O último é otimizado para curtos tempos de espera - com a capacidade de ativar a rotação para um número definido de iterações. Ele também possui uma implementação gerenciada mais eficiente e permite que uma espera seja cancelada por meio de um CancellationToken. No entanto, ele não pode ser usado para sinalização interprocessos. ManualResetEventSlim não inclui a subclasse WaitHandle; no entanto, expõe uma propriedade WaitHandle que retorna um objeto baseado em WaitHandle quando chamado (com o perfil de desempenho de um identificador de espera tradicional).
 
 Aguardar ou sinalizar um AutoResetEvent ou ManualResetEvent leva cerca de um microssegundo (presumindo que não haja bloqueio). ManualResetEventSlim e CountdownEvent podem ser até 50 vezes mais rápidos em cenários de espera curta, devido à sua falta de confiança no sistema operacional e ao uso criterioso de construções giratórias (spinning). Na maioria dos cenários, no entanto, a sobrecarga das próprias classes de sinalização não cria um gargalo e, portanto, raramente é uma consideração.
 
-Wait Handles e o ThreadPool
+
+### Wait Handles e o ThreadPool
 
 Se seu aplicativo tiver muitos threads que passam a maior parte do tempo bloqueados em um identificador de espera, você pode reduzir a carga de recursos chamando ThreadPool.RegisterWaitForSingleObject. Este método aceita um delegado que é executado quando um identificador de espera é sinalizado. Enquanto aguarda, ele não amarra um fio:
 
+```csharp
 static ManualResetEvent _starter = new ManualResetEvent(false);
 static void Main(string[] args)
 {
@@ -3691,6 +3825,8 @@ public static void Go(object data, bool timedOut)
     Console.WriteLine("Started - " + data);
     // Perform task...
 }
+```
+
 
 Quando o identificador de espera é sinalizado (ou o tempo limite se esgota), o delegado é executado em um thread em pool.
 
@@ -3698,14 +3834,18 @@ Além do identificador de espera e do delegado, o RegisterWaitForSingleObject ac
 
 O RegisterWaitForSingleObject é particularmente valioso em um servidor de aplicativos que deve lidar com muitas solicitações simultâneas. Suponha que você precise bloquear um ManualResetEvent e simplesmente chamar WaitOne:
 
+```csharp
 void AppServerMethod()
 {
     _starter.WaitOne();
     // ... continue execution
 }
+```
+
 
 Se 100 clientes chamarem esse método, 100 threads do servidor serão vinculados pela duração do bloqueio. Substituir _wh.WaitOne por RegisterWaitForSingleObject permite que o método retorne imediatamente, sem desperdiçar threads:
 
+```csharp
 void AppServerMethod2()
 {
     RegisteredWaitHandle reg = ThreadPool.RegisterWaitForSingleObject
@@ -3716,21 +3856,26 @@ static void Resume(object data, bool timedOut)
 {
     // ... continue execution
 }
+```
+
 
 O objeto de dados passado para Continuar permite a continuidade de qualquer dado temporário.
 
-Monitor (métodos Wait/Pulse/PulseAll) 
+### Monitor (métodos Wait/Pulse/PulseAll) 
 
 A classe de monitor possui dois métodos estáticos Wait and Pulse que fornecem um mecanismo de sinalização simples, resumidamente o Wait bloqueia até receber notificação de outro thread; Pulse fornece essa notificação. 
-Método	Descrição
-Pulse	Notifica o thread na fila de espera que o estado do objeto bloqueado foi alterado, movendo o thread da fila de espera para a fila de pronta.
-PulseAll	Notifica todos os threads em espera que o estado do objeto bloqueado foi alterado, movendo todos os threads da fila de espera para a fila de pronta.
-Wait	Libera o bloqueio exclusivo no objeto e bloqueia o thread atual até recuperar o bloqueio. O thread atual será colocado na fila de espera e ficará em estado de espera até outro thread chamar Pulse ou PulseAll para que possa retomar sua execução
+
+|     Método      |     Descrição                         |
+|-----------------|--------------------------------------------------|
+|     Pulse       |     Notifica o thread na fila de espera que o estado   do objeto bloqueado foi alterado, movendo o thread da fila de espera para a   fila de pronta.                              |
+|     PulseAll    |     Notifica todos os threads em espera que o estado   do objeto bloqueado foi alterado, movendo todos os threads da fila de espera   para a fila de pronta.                   |
+|     Wait        |     Libera o bloqueio exclusivo no objeto e bloqueia   o thread atual até recuperar o bloqueio. O thread atual será colocado na fila   de espera e ficará em estado de espera até outro thread chamar Pulse ou   PulseAll para que possa retomar sua execução    |
 
 A Wait deve ser executada antes do Pulse para que o sinal funcione. Se o Pulse for executado primeiro, seu pulso será perdido e o Wait deverá aguardar um novo Pulse ou permanecer bloqueado para sempre. Isso difere do comportamento de um AutoResetEvent, em que seu método Set tem um efeito de "travamento" e, portanto, é eficaz se chamado antes do WaitOne. São as construções mais versáteis, mas são mais difíceis de usar corretamente do que outras primitivas de sincronização como AutoResetEvent. 
 
 É necessário especificar um objeto de sincronização, uma instrução lock, ao chamar Wait ou Pulse. Se dois threads usarem o mesmo objeto, eles poderão sinalizar um ao outro. Se eles forem chamados enquanto não estiverem bloqueado antes de chamar Wait ou Pulse, eles lançarão a SynchronizationLockException. Por exemplo:
 
+```csharp
 readonly object key = new object();
 
 // thread A
@@ -3738,17 +3883,27 @@ lock (key) Monitor.Wait(key);
 
 // thread B
 lock (key) Monitor.Pulse(key);
+```
+
 
 Quando um thread é temporariamente impedido de executar, ele chama Wait() Isso faz com que o thread entre em suspensão e o bloqueio desse objeto seja liberado, permitindo que outro thread use o objeto. Em um momento posterior, o thread adormecido é despertado quando outro thread entra no mesmo bloqueio e chama Pulse() ou PulseAll(). Uma chamada para Pulse() retoma o primeiro thread na fila de threads aguardando pelo bloqueio. Uma chamada para PulseAll sinaliza a liberação do bloqueio para todos os threads em espera.
 
 Você pode ter notado um pequeno problema com o código acima. Se o thread A mantém a lock no objeto key, por que a thread B não é bloqueada quando tenta obter a lock? Obviamente, isso é tratado adequadamente. A chamada Wait no thread A libera o lock antes de aguardar. Isso permite que o thread B adquira o lock e a chamada Pulse. O thread A é retomado, mas precisa aguardar até o thread B liberar o lock, para que ele possa recuperá-lo e concluir a chamada Wait. Observe que Pulse nunca bloqueia.
- 
 
-A ready queue é a coleção de threads que aguardam um lock  específico. Os métodos Monitor.Wait introduzem outra fila: waiting queue. Isso é necessário, pois esperar por um Pulse é diferente de esperar para adquirir um lock. Como a fila pronta, a fila de espera é FIFO.
- 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/lockowner.png" alt="Image" width="600px" />
+</p>
+
+
+A ready queue é a coleção de threads que aguardam um lock específico. Os métodos Monitor.Wait introduzem outra fila: waiting queue. Isso é necessário, pois esperar por um Pulse é diferente de esperar para adquirir um lock. Como a fila pronta, a fila de espera é FIFO.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/readyqueue.png" alt="Image" width="400px" />
+</p>
 
 Essas filas podem levar a um comportamento inesperado. Quando Pulse ocorre, o cabeçalho da fila de espera é liberado e adicionado à fila de espera. No entanto, se houver outros threads na fila pronta, eles adquirirão o bloqueio antes do thread lançado. Isso é um problema, porque a linha que adquire o bloqueio pode alterar o estado em que a thread pulsada depende. A solução é usar uma condição while dentro da lockinstrução:
 
+```csharp
 readonly object key = new object();
 bool block = true;
 
@@ -3766,6 +3921,8 @@ lock (key)
     block = false;
     Monitor.Pulse(key);
 }
+```
+
 
 O código acima é realmente uma implementação de um AutoResetEvent. Se você omitir a instrução  block = true no thread A, seria a ManualResetEvent. Se você usar um int vez de bool para a condição, seria um Semaphore. Isso mostra o quão versátil é esse padrão, pois mostra o motivo da regra na qual os bloqueios devem ser usados: eles protegem a variável de condição do acesso simultâneo. Bloqueios também são barreiras (barriers) de memória, portanto, você não precisa declarar as variáveis de condição como volatile. 
 Você tem controle total sobre quais condições usar no loop while, ele resolve os problemas: 
@@ -3782,6 +3939,7 @@ Abaixo está um exemplo com o código fonte completo que demonstra a versatilida
 
 Este é um conjunto bastante complexo de condições. Você pode implementar isso usando uma combinação de construções de nível superior, mas seria mais difícil. O padrão torna essa implementação relativamente trivial.
 
+```csharp
 class BlockingQueue<T>
 {
     readonly int _Size = 0;
@@ -3871,24 +4029,30 @@ internal static void Test()
 
     q.Quit();
 }
+```
 
-Classe CountdownEvent
+
+### Classe CountdownEvent
 
 O .NET 4 introduziu uma nova classe chamada CoundownEvent, definida no namespace System.Threading. O cenário de uso é direto: você precisa aguardar um número predefinido de threads para concluir seu trabalho. Antes do .NET 4, isso era implementado usando vários objetos EventWaitHandle e chamando o método WaitHandle.WaitAll. Como esse é um cenário comum, a Microsoft decidiu implementar essa funcionalidade no .NET. As tabelas abaixo listam os métodos e propriedades mais comuns de CoundownEvent.
-Método	Descrição
-CountdownEvent	Construtor que aceita como parâmetro um valor inteiro chamado count, representando o número de sinais que precisa receber antes de ser sinalizado.
-AddCount	Duas sobrecargas. Aumenta a contagem atual do CountdownEvent em um, ou por um valor especificado. Se o objeto CountdownEvent já estiver definido, esse método poderá gerar uma InvalidOperationException.
-Dispose	Este é o método da interface IDisposable. Você deve chamar esse método para garantir que os recursos do SO sejam liberados quando esse objeto não for mais necessário.
-Reset	Duas sobrecargas. Redefine o CurrentCount para o valor de InitialCount ou para um valor especificado.
-Signal	Duas sobrecargas. Registra um sinal com o CountdownEvent, diminuindo o valor de CurrentCount por um ou por um valor especificado.
-TryAddCount	Duas sobrecargas. Tenta incrementar CurrentCount por um ou por um valor especificado. Este método não gera uma exceção, como AddCount. Retorna verdadeiro ou falso para indicar o sucesso ou falha da operação.
-Wait	Seis sobrecargas. Bloqueia o thread atual até que o CountdownEvent seja definido. As sobrecargas são usadas para chamar o método com um token de cancelamento e/ou com um tempo limite.
 
-Propriedade	Descrição
-CurrentCount	Propriedade somente leitura que retorna o número de sinais restantes necessários para definir o evento.
-InitialCount	Propriedade somente leitura que retorna o número de sinais inicialmente necessários para definir o evento.
-IsSet	Propriedade somente leitura que retorna true se o evento estiver definido.
-WaitHandle	Propriedade somente leitura que retorna um WaitHandle usado para aguardar a configuração do evento.
+|     Método            |     Descrição                                  |
+|-----------------------|---------------------------------------------------|
+|     CountdownEvent    |     Construtor que aceita como parâmetro um valor   inteiro chamado count, representando o número de sinais que precisa receber   antes de ser sinalizado.                            |
+|     AddCount          |     Duas sobrecargas. Aumenta a contagem atual do   CountdownEvent em um, ou por um valor especificado. Se o objeto   CountdownEvent já estiver definido, esse método poderá gerar uma   InvalidOperationException.          |
+|     Dispose           |     Este é o método da interface IDisposable. Você   deve chamar esse método para garantir que os recursos do SO sejam liberados quando   esse objeto não for mais necessário.                    |
+|     Reset             |     Duas sobrecargas. Redefine o CurrentCount para o   valor de InitialCount ou para um valor especificado.                                        |
+|     Signal            |     Duas sobrecargas. Registra um sinal com o   CountdownEvent, diminuindo o valor de CurrentCount por um ou por um valor   especificado.                                                  |
+|     TryAddCount       |     Duas sobrecargas. Tenta incrementar CurrentCount   por um ou por um valor especificado. Este método não gera uma exceção, como   AddCount. Retorna verdadeiro ou falso para indicar o sucesso ou falha da   operação.    |
+|     Wait              |     Seis sobrecargas. Bloqueia o thread atual até que   o CountdownEvent seja definido. As sobrecargas são usadas para chamar o   método com um token de cancelamento e/ou com um tempo limite.                              |
+
+|     Propriedade     |     Descrição                           |
+|---------------------|----------------------------------------------|
+|     CurrentCount    |     Propriedade somente leitura que retorna o número   de sinais restantes necessários para definir o evento.       |
+|     InitialCount    |     Propriedade somente leitura que retorna o número   de sinais inicialmente necessários para definir o evento.    |
+|     IsSet           |     Propriedade somente leitura que retorna true se o   evento estiver definido.                                    |
+|     WaitHandle      |     Propriedade somente leitura que retorna um   WaitHandle usado para aguardar a configuração do evento.           |
+
 
 A classe System.Threading.CountdownEvent representa um evento definido quando a contagem é zero. Embora CountdownEvent.CurrentCount seja maior que zero, um thread que chama CountdownEvent.Wait é bloqueado. Chame CountdownEvent.Signal para diminuir a contagem de um evento.
 
@@ -3896,10 +4060,14 @@ Em contraste com ManualResetEvent ou ManualResetEventSlim, que você pode usar p
 
 Para usar CountdownEvent, instancie a classe com o número de threads ou "contagens" nas quais você deseja esperar:
 
+```csharp
 var countdown  = novo CountdownEvent (3); // Inicialize com "count" de 3.
+```
+
 
 O sinal de chamada diminui a "contagem"; chamada Espera bloqueia até que a contagem desça para zero. Por exemplo:
 
+```csharp
 static CountdownEvent _countdown = new CountdownEvent(3);
 
 static void Main(string[] args)
@@ -3918,6 +4086,8 @@ static void SaySomething(object thing)
     Console.WriteLine(thing);
     _countdown.Signal();
 }
+```
+
 
 Às vezes, os problemas para os quais o CountdownEvent é eficaz podem ser resolvidos mais facilmente usando as construções de paralelismo estruturado (PLINQ e a classe Parallel).
 
@@ -3925,7 +4095,7 @@ Você pode recriar a contagem de um CountdownEvent ligando para AddCount. No ent
 
 Como ManualResetEventSlim, CountdownEvent expõe uma propriedade WaitHandle para cenários em que alguma outra classe ou método espera um objeto com base em WaitHandle.
 
-Classe Barrier
+### Classe Barrier
 
 Em um cenário multithread, há situações em que você gera vários threads e deseja garantir que eles cheguem todos em um determinado ponto antes que você possa continuar a execução do seu código. Um exemplo comum para esse cenário é o seguinte: Um grupo de amigos decide viajar de carro do ponto A ao ponto C, via ponto B. Eles querem começar a viajar juntos do ponto A e parar no ponto B; eles planejam começar juntos novamente para viajar e se encontrar no ponto final C. Alguns deles podem até decidir que não querem mais ir e voltar para casa.
 
@@ -3933,25 +4103,28 @@ A classe System.Threading.Barrier representa uma barreira de execução do threa
 
 Antes de analisar uma possível implementação, você precisa examinar o que o .NET pode oferecer para resolver esse tipo de problema. Uma maneira seria usar o evento Countdown, mas na verdade não está modelando o que você precisa! O .NET 4 introduziu uma nova classe chamada System.Threading.Barrier que lida com exatamente essas situações. As tabelas abixo listam alguns dos métodos e propriedades da classe.
 
-Método	Descrição
-Barrier Constructor	Inicializa uma nova instância da classe Barrier. Este método possui duas sobrecargas, ambas tomando como parâmetro o número de participantes.
-A segunda sobrecarga usa como parâmetro extra uma Ação que será executada após todos os participantes terem chegado à barreira em uma fase.
-AddParticipant	Envie uma notificação para a Barreira de que haverá mais um participante.
-AddParticipants	Envie uma notificação para a Barreira de que haverá vários outros participantes.
-Dispose	Este é o método da interface IDisposable. Você deve chamar esse método para garantir que os recursos do SO sejam liberados quando esse objeto não for mais necessário.
-RemoveParticipant	Envia uma notificação para a Barreira de que haverá menos um participante.
-RemoveParticipants	Envia uma notificação para a Barreira de que haverá menos participantes.
-SignalAndWait	Seis sobrecargas. Sinais de que um participante alcançou a barreira e espera que todos os outros participantes também atinjam a barreira. As sobrecargas são usadas para chamar o método com um token de cancelamento e / ou com um tempo limite.
+|     Método                 |     Descrição                         |
+|----------------------------|-----------------------------------------|
+|     Barrier Constructor    |     Inicializa uma nova instância da classe Barrier.   Este método possui duas sobrecargas, ambas tomando como parâmetro o número de   participantes.     A segunda sobrecarga usa como parâmetro extra uma   Ação que será executada após todos os participantes terem chegado à barreira   em uma fase.    |
+|     AddParticipant         |     Envie uma notificação para a Barreira de que   haverá mais um participante.                           |
+|     AddParticipants        |     Envie uma notificação para a Barreira de que   haverá vários outros participantes.                        |
+|     Dispose                |     Este é o método da interface IDisposable. Você   deve chamar esse método para garantir que os recursos do SO sejam liberados   quando esse objeto não for mais necessário.                    |
+|     RemoveParticipant      |     Envia uma notificação para a Barreira de que   haverá menos um participante.                                        |
+|     RemoveParticipants     |     Envia uma notificação para a Barreira de que   haverá menos participantes.                          |
+|     SignalAndWait          |     Seis sobrecargas. Sinais de que um participante   alcançou a barreira e espera que todos os outros participantes também atinjam   a barreira. As sobrecargas são usadas para chamar o método com um token de   cancelamento e / ou com um tempo limite.                                                  |
+
 
 Propriedades de System.Threading.Barrier
 
-Propriedade	Descrição
-CurrentPhaseNumber	Propriedade somente leitura que retorna o número da fase atual da barreira.
-ParticipantCount	Propriedade somente leitura que retorna o número total de participantes na barreira.
-ParticipantsRemaining	Propriedade somente leitura que retorna o número de participantes na barreira que ainda não chegou.
+|     Propriedade              |     Descrição                   |
+|------------------------------|--------------------------------|
+|     CurrentPhaseNumber       |     Propriedade somente leitura que retorna o número   da fase atual da barreira.                            |
+|     ParticipantCount         |     Propriedade somente leitura que retorna o número   total de participantes na barreira.                   |
+|     ParticipantsRemaining    |     Propriedade somente leitura que retorna o número   de participantes na barreira que ainda não chegou.    |
 
 Considere o seguinte snippet de código que usa a classe Barrier:
 
+```csharp
 var participants = 5;
 Barrier barrier = new Barrier(participants + 1,
 // We add one for the main thread.
@@ -3990,12 +4163,14 @@ barrier.ParticipantCount - 1);
 barrier.SignalAndWait(); // Waiting at the first phase
 barrier.SignalAndWait(); // Waiting at the second phase
 Console.WriteLine("Main thread is done!");
+```
+
 
 Nesta amostra, você cria uma barreira para acompanhar os participantes que chegaram aos pontos de reunião. Você precisa inicializar a barreira com o número de participantes mais um. O participante extra é usado pelo thread principal.
 
 Então você cria uma tarefa por participante. A instrução var localCopy = i captura o valor do iterador, para evitar problemas que possam aparecer. Apenas para tornar o cenário mais interessante, todas as outras tarefas “mudarão de idéia” e voltarão, mas não antes de informar as outras. O thread principal está chamando de barreira.SignalAndWait duas vezes, uma vez para cada fase.
 
-CONSTRUÇÕES DE SINCRONIZAÇÃO SEM BLOQUEIO
+### CONSTRUÇÕES DE SINCRONIZAÇÃO SEM BLOQUEIO
 
 Anteriormente, dissemos que a necessidade de sincronização surge mesmo no simples caso de atribuir ou incrementar um campo. Embora o bloqueio sempre possa satisfazer essa necessidade, um bloqueio contido significa que um thread deve bloquear, sofrendo a sobrecarga de uma alternância de contexto e a latência de ser programado, o que pode ser indesejável em cenários altamente simultâneos e críticos para o desempenho. As construções de sincronização sem bloqueio do .NET Framework podem executar operações simples sem nunca bloquear, pausar ou aguardar.
 
@@ -4003,6 +4178,7 @@ Escrever código multithread nonblocking ou lock-free corretamente é complicado
 
 As abordagens nonblocking também funcionam em vários processos. Um exemplo de onde isso pode ser útil está na leitura e gravação de memória compartilhada do processo.
 
+```csharp
 class Foo
 {
     public int _answer;
@@ -4019,6 +4195,8 @@ class Foo
         if (_complete) Console.WriteLine(_answer);
     }
 }
+```
+
 
 Se os métodos A e B forem executados simultaneamente em diferentes threads, será possível que B escreva “0”? A resposta é sim - pelos seguintes motivos:
 - O compilador, CLR ou CPU pode reordenar as instruções do seu programa para melhorar a eficiência.
@@ -4026,6 +4204,7 @@ Se os métodos A e B forem executados simultaneamente em diferentes threads, ser
 
 Trabalhar com campos graváveis compartilhados sem bloqueios ou cercas está pedindo por problemas. Há muitas informações enganosas sobre esse tópico - incluindo a documentação do MSDN, que afirma que o MemoryBarrier é necessário apenas em sistemas multiprocessadores com pouca memória, como um sistema que utiliza vários processadores Itanium. Podemos demonstrar que as barreiras de memória são importantes nos processadores Intel Core-2 e Pentium comuns com o seguinte programa curto. Você precisará executá-lo com as otimizações ativadas e sem um depurador (no Visual Studio, selecione Release Mode no gerenciador de configuração da solução e inicie sem depuração):
 
+```csharp
 bool complete = false;
 var t = new Thread(() =>
 {
@@ -4040,17 +4219,20 @@ t.Start();
 Thread.Sleep(1000);
 complete = true;
 t.Join();        // Blocks indefinitely
+```
+
 
 Este programa nunca termina porque a variável complete é armazenada em cache em um registro da CPU. Inserir uma chamada para Thread.MemoryBarrier dentro do loop while (ou travar a leitura concluída) corrige o erro.
 
 Uma boa abordagem é começar colocando barreiras de memória antes e depois de cada instrução que lê ou grava um campo compartilhado e depois retira os que você não precisa. Se você não tiver certeza, deixe-o dentro. Ou melhor: volte a usar bloqueios!
 
-Thread.MemoryBarrier 
+### Thread.MemoryBarrier 
 
 O C# e o tempo de execução são muito cuidadosos para garantir que essas otimizações não quebrem o código comum de thread único - ou o código multithread que faz uso adequado dos bloqueios. Fora desses cenários, você deve derrotar explicitamente essas otimizações criando barreiras de memória (também chamadas cercas de memória) para limitar os efeitos do reordenamento de instruções e do cache de leitura / gravação.
 
 O tipo mais simples de barreira de memória é uma barreira de memória completa (full fence) que impede qualquer tipo de instrução reordenar ou armazenar em cache em torno dessa barreira. Chamar Thread.MemoryBarrier gera uma cerca completa; podemos corrigir nosso exemplo aplicando quatro cercas completas da seguinte maneira:
 
+```csharp
 public void MemoryBarrier_A()
 {
     _answer = 123;
@@ -4068,6 +4250,8 @@ public void MemoryBarrier_B()
         Console.WriteLine(_answer);
     }
 }
+```
+
 
 As barreiras 1 e 4 impedem que este exemplo escreva "0". As barreiras 2 e 3 fornecem uma garantia de atualização: elas garantem que se B for executado após A, a leitura de _complete será avaliada como verdadeira.
 
@@ -4076,13 +4260,18 @@ Uma cerca completa (full fence) leva cerca de dez nanossegundos em um desktop. O
 - Todos os métodos da classe Interlocked 
 - Retornos de chamada assíncronos que usam o conjunto de threads - incluem delegados assíncronos, retornos de chamada APM e continuações de tarefas
 - Qualquer coisa que dependa de sinalização, como iniciar ou aguardar uma tarefa. Em virtude desse último ponto, o seguinte é seguro para threads:
+
+```csharp
 int x = 0;
 Task t = Task.Factory.StartNew (() => x++);
 t.Wait();
 Console.WriteLine (x);    // 1
+```
+
 
 Você não precisa necessariamente de uma cerca completa com cada leitura ou gravação individual. Se tivéssemos três campos de resposta, nosso exemplo ainda precisaria de apenas quatro cercas:
 
+```csharp
 class Foo_Partial
 {
     int _answer1, _answer2, _answer3;
@@ -4106,22 +4295,30 @@ class Foo_Partial
         }
     }
 }
+```
 
-Classe Volatile
+
+### Palavra-chave Volatile
 
 Outra maneira (mais avançada) de resolver esse problema apresentado anteriormente relacionado ao campo _complete é utilizando outra classe no .NET Framework: System.Threading.Volatile. Essa classe possui um método especial de gravação e leitura, e esses métodos desabilitam as otimizações do compilador para que você possa forçar a ordem correta no seu código. O uso desses métodos na ordem correta pode ser bastante complexo, portanto, o .NET oferece a palavra-chave volátil que você pode aplicar a um campo. Você então alteraria a declaração do seu campo para isto:
 
+```csharp
 volatile bool _complete;
+```
 
 A palavra-chave volátil instrui o compilador a gerar uma cerca de aquisição em todas as leituras desse campo e uma cerca de liberação em todas as gravações nesse campo. Uma cerca de aquisição impede que outras leituras/gravações sejam movidas antes da cerca; uma barreira de liberação impede que outras leituras/gravações sejam movidas após a barreira. Essas “meias cercas” são mais rápidas que as cercas completas, porque dão ao tempo de execução e ao hardware mais espaço para otimização. O efeito da aplicação de voláteis a campos pode ser resumido da seguinte forma:
-First instruction	Second instruction	Can they be swapped?
-Read	Read	No
-Read	Write	No
-Write	Write	No (The CLR ensures that write-write operations are never swapped, even without the volatile keyword)
-Write	Read	Yes!
+
+|     First   instruction    |     Second   instruction    |     Can   they be swapped?                 |
+|----------------------------|-----------------------------|---------------|
+|     Read                   |     Read                    |     No          |
+|     Read                   |     Write                   |     No          |
+|     Write                  |     Write                   |     No (The CLR ensures that write-write operations are never swapped,   even without the volatile keyword)    |
+|     Write                  |     Read                    |     Yes!       |
 
 Observe que a aplicação de volátil não impede que uma gravação seguida de uma leitura seja trocada, e isso pode criar quebra-cabeças. Joe Duffy ilustra bem o problema com o seguinte exemplo: se Test1 e Test2 forem executados simultaneamente em threads diferentes, é possível que a e b terminem com o valor 0 (apesar do uso de voláteis em x e y):
 
+
+```csharp
 class IfYouThinkYouUnderstandVolatile
 {
     volatile int x, y;
@@ -4138,8 +4335,10 @@ class IfYouThinkYouUnderstandVolatile
         int b = x;        // Volatile read (acquire-fence)
     }
 }
-
- 
+```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/volatile.png" alt="Image" width="400px" />
+</p>
 
 Isso representa um forte argumento para evitar a volatilidade: mesmo se você entender a sutileza neste exemplo, outros desenvolvedores trabalhando no seu código também a entenderão? Uma cerca completa entre cada uma das duas atribuições no Teste1 e Teste2 (ou uma trava) resolve o problema.
 
@@ -4147,37 +4346,47 @@ Isso representa um forte argumento para evitar a volatilidade: mesmo se você en
 
 A palavra-chave volátil não é suportada com argumentos de passagem por referência ou variáveis locais capturadas: nesses casos, você deve usar os métodos VolatileRead e VolatileWrite.
 
-VolatileRead e VolatileWrite
+### VolatileRead e VolatileWrite
 
 Os métodos estáticos VolatileRead e VolatileWrite na classe Thread leem/gravam uma variável enquanto aplicam (tecnicamente, um superconjunto) as garantias feitas pela palavra-chave volátil. Suas implementações são relativamente ineficientes, pois geram cercas completas. 
 
 
-Interlocked
+### Interlocked
 
 Tornar as operações atômicas é o trabalho da classe Interlocked que pode ser encontrada no namespace System.Threading. A classe Interlocked é usada para sincronizar o acesso de objetos de memória compartilhada entre vários threads. A classe intertravada fornece a seguinte operação útil na memória compartilhada:
-Método	Descrição
-Add	Adiciona dois inteiros de 32 ou 64 bits e substitui o primeiro inteiro pela soma, como uma operação atômica.
-CompareExchange	Compara o primeiro e o terceiro parâmetros de igualdade e, se forem iguais, substitui o valor do primeiro parâmetro pelo segundo parâmetro.
-Decrement	Decrementa uma variável especi ﬁ cada e armazena o resultado, como uma operação atômica.
-Exchange	Define um objeto para um valor especificado e retorna uma referência ao objeto original, como uma operação atômica.
-Increment	Incrementa uma variável especi ﬁ cada e armazena o resultado, como uma operação atômica.
-Read	Carrega um valor de 64 bits como uma operação atômica e o retorna ao chamador. Isso é necessário apenas em plataformas de 32 bits
+
+|     Método             |     Descrição                            |
+|------------------------|------------------------------------------|
+|     Add                |     Adiciona dois inteiros de 32 ou 64 bits e   substitui o primeiro inteiro pela soma, como uma operação atômica.          |
+|     CompareExchange    |     Compara o primeiro e o terceiro parâmetros de   igualdade e, se forem iguais, substitui o valor do primeiro parâmetro pelo   segundo parâmetro.    |
+|     Decrement          |     Decrementa uma variável especi ﬁ cada e armazena   o resultado, como uma operação atômica.             |
+|     Exchange           |     Define um objeto para um valor especificado e   retorna uma referência ao objeto original, como uma operação atômica.         |
+|     Increment          |     Incrementa uma variável especi ﬁ cada e armazena   o resultado, como uma operação atômica.                  |
+|     Read               |     Carrega um valor de 64 bits como uma operação   atômica e o retorna ao chamador. Isso é necessário apenas em plataformas de   32 bits              |
 
 No exemplo anterior, o problema essencial era que as operações de adição(n = n + 1 ou n++) e subtração (num = num – 1 ou n--) não eram atômicas tanto para leitura quanto para gravação. Ao utilizar o Interlocked ficaria o seguinte:
 
+
+```csharp
 for (int i = 0; i < length; i++)
 {
     Interlocked.Decrement(ref num); //Ou Interlocked.Increment(ref num);
 }
+```
+
 
 O Interlocked garante que as operações de incremento e decremento sejam executadas atomicamente. Nenhum outro thread verá resultados intermediários. Obviamente, adicionar e subtrair é uma operação simples. Se você tiver operações mais complexas, ainda precisará usar um lock.
 
 O Interlocked também oferece suporte à alternância de valores usando o método Exchange. Você usa esse método da seguinte maneira:
 
+```csharp
 if (Interlocked.Exchange(ref n, 1) == 0) { }
+```
+
 
 Esse código recupera o valor atual e o define imediatamente para o novo valor na mesma operação. Retorna o valor anterior antes de alterá-lo. A seguir um exemplo de uso de Interlocked.Exchange:
 
+```csharp
 //0 for false, 1 for true.
 private static int usingResource = 0;
 private const int numThreadIterations = 5;
@@ -4237,9 +4446,12 @@ static bool UseResource()
         return false;
     }
 }
+```
+
 
 As operações matemáticas do Interlocked estão restritas a Incremento, Decremento e Adição. Se você deseja multiplicar - ou executar qualquer outro cálculo - você pode fazê-lo no estilo livre de bloqueio, usando o método CompareExchange (normalmente em conjunto com a espera em rotação). Este método primeiro verifica se o valor esperado está lá; se for, substitui-o por outro valor. O exmplo abaixo mostra o que pode dar errado ao comparar e trocar um valor em uma operação não atômica.
 
+```csharp
 int value = 1;
 Task t1 = Task.Run(() =>
 {
@@ -4256,9 +4468,13 @@ Task t2 = Task.Run(() =>
 });
 Task.WaitAll(t1, t2);
 Console.WriteLine(value); // Displays 2
+```
+
 
 A tarefa t1 começa a executar e vê que o valor é igual a 1. Ao mesmo tempo, t2 altera o valor para 3 e, em seguida, t1 o altera de volta para 2. Para evitar isso, você pode usar bloqueios:
 
+
+```csharp
 object _lock = new object();
 Task t1 = Task.Run(() =>
 {
@@ -4279,9 +4495,12 @@ Task t2 = Task.Run(() =>
         value = 3;
     }
 });
+```
+
 
 Ou com a seguinte instrução Interlocked:
 
+```csharp
 Interlocked.CompareExchange (ref value, newValue, compareTo);
 
 	Que basicamente faz isso:
@@ -4294,43 +4513,45 @@ Task t1 = Task.Run(() =>
 {
     Interlocked.CompareExchange(ref value, 2, 1);
 });
+```
+
 
 Isso garante que comparar o valor e trocá-lo por um novo seja uma operação atômica. Dessa forma, nenhum outro thread pode alterar o valor entre compará-lo e trocá-lo. Interlocked.CompareExchange atualiza um campo com um valor especificado se o valor atual do campo corresponder ao terceiro argumento. Em seguida, ele retorna o valor antigo do campo, para que você possa testar se ele foi bem-sucedido comparando-o com o instantâneo original. Se os valores diferirem, isso significa que outro thread o antecipou; nesse caso, você gira e tenta novamente.
 
 Todos os métodos da Interlocked geram uma barreira completa. Portanto, os campos que você acessa via Interlocked não precisam de cercas adicionais, a menos que sejam acessados em outros lugares do programa sem o Interlocked ou um bloqueio. Os métodos de intertravamento têm uma sobrecarga típica de 10 ns - metade da de um bloqueio não controlado. Além disso, eles nunca podem sofrer o custo adicional da alternância de contexto devido ao bloqueio. O outro lado é que usar o Interlocked dentro de um loop com muitas iterações pode ser menos eficiente do que obter um único bloqueio ao redor do loop (embora o Interlocked permita maior simultaneidade).
 
-System.Threading.CancellationTokenSource
+### System.Threading.CancellationTokenSource
 
 A classe Task da suporte a cancelamento cooperativo e é totalmente integrado com a classe System.Threading.CancellationTokenSource e com a classe System.Threading.CancellationToken, que são novos no Framework 4. NET. Muitos dos construtores da classe System.Threading.Tasks.Task tem um CancellationToken como parâmetro de entrada. Muitas das sobrecargas StartNew e Run também possuem um CancellationToken.
 
-Cancelando Tasks
+### Cancelando Tasks
 
 A partir do .NET Framework 4, o .NET Framework usa um modelo unificado para cancelamento cooperativo de operações assíncronas ou síncronas de longa execução. Este modelo é baseado em um objeto leve chamado token de cancelamento. Antes do .NET 4, as formas de cancelar uma operação em andamento eram inseguras. Eles incluíam abortar e interromper threads ou até abandonar operações nas quais você não estava mais interessado. Embora isso funcionasse na maioria das vezes, os cancelamentos foram a fonte de muitos erros.
 
 Os cancelamentos fornecidos no .NET são cancelamentos cooperativos, o que significa que você pode enviar uma solicitação de cancelamento para outro thread, ou tarefa, mas é sua escolha atender à solicitação. Os recursos de cancelamento são implementados usando uma classe, CancellationTokenSource e uma estrutura, CancellationToken.  O objeto solicitante invoca uma ou mais operações canceláveis, por exemplo criando novos threads, itens de trabalho do ThreadPool ou tarefas, passa o token para cada operação. As operações individuais podem, por sua vez, passar cópias do token para outras operações. Posteriormente, o objeto solicitante que criou o token pode usá-lo para solicitar que as operações parem o que estão fazendo. Somente o objeto solicitante pode emitir a solicitação de cancelamento, e cada ouvinte é responsável por perceber a solicitação e respondê-la de forma apropriada e oportuna.
 
 A estrutura de cancelamento é implementada como um conjunto de tipos relacionados, que estão listados na tabela a seguir.
-Nome de tipo	Descrição
-CancellationTokenSource
-O objeto que cria um token de cancelamento, e também emite o pedido de cancelamento para todas as cópias desse token.
-CancellationToken
-O tipo de valor leve passado a um ou mais ouvintes, normalmente como um parâmetro de método. Os ouvintes monitoram o valor da propriedade IsCancellationRequested do token por sondagem, retorno de chamada ou identificador de espera.
-OperationCanceledException
-As sobrecargas do construtor desta exceção aceitam CancellationToken como um parâmetro. Os ouvintes podem, opcionalmente, lançar essa exceção para verificar a origem do cancelamento e notificar aos outros que ela respondeu a uma solicitação de cancelamento.
+
+|     Nome   de tipo                |     Descrição                      |
+|-----------------------------------|-------------------|
+|     CancellationTokenSource       |     O objeto que cria um token de cancelamento, e também emite o pedido   de cancelamento para todas as cópias desse token.                                                               |
+|     CancellationToken             |     O tipo de valor leve passado a um ou mais ouvintes, normalmente como   um parâmetro de método. Os ouvintes monitoram o valor da propriedade IsCancellationRequested   do token por sondagem, retorno de chamada ou identificador de espera.          |
+|     OperationCanceledException    |     As sobrecargas do construtor desta exceção aceitam CancellationToken   como um parâmetro. Os ouvintes podem, opcionalmente, lançar essa exceção para   verificar a origem do cancelamento e notificar aos outros que ela respondeu a   uma solicitação de cancelamento.    |
 
 O cancelamento ocorre ao solicitar um código que chama o método CancellationTokenSource.Cancel e o delegado do usuário finaliza a operação. No entanto, uma operação pode ser finalizada:
 1.	Simplesmente retornando do delegado;
 2.	Chamando o método CancellationTokenSource.Cancel.
 
 A seguir, são etapas gerais para implementar o modelo de cancelamento:
-1.	Instancie um CancellationTokenSource, se um thread deseja ter a capacidade de cancelar operações subseqüentes precisa de um objeto CancellationTokenSource, que gerencia e envia uma notificação de cancelamento para os tokens de cancelamento individuais.
-2.	Obtenha um CancellationToken da propriedade CancellationTokenSource.Token.
-3.	Passe o CancellationToken para cada tarefa ou thread que escuta o cancelamento.
+1.	**Instancie um CancellationTokenSource**, se um thread deseja ter a capacidade de cancelar operações subseqüentes precisa de um objeto CancellationTokenSource, que gerencia e envia uma notificação de cancelamento para os tokens de cancelamento individuais.
+2.	**Obtenha um CancellationToken** da propriedade CancellationTokenSource.Token.
+3.	**Passe o CancellationToken para cada tarefa ou thread** que escuta o cancelamento.
 4.	Forneça um mecanismo para cada tarefa ou thread para responder ao cancelamento. Operação assíncrona cancelável significa uma operação que oferece suporte para cancelamentos ou um novo thread que será criada pelo thread atual. Isso normalmente é expresso na forma de um ou vários métodos sobrecarregados que aceitam um CancellationToken .
-5.	Chame o método CancellationTokenSource.Cancel para fornecer uma notificação de cancelamento que cancela as operações canceláveis em andamento. Todas as operações em andamento podem usar o CancelationToken enviado como parâmetro para verificar se um cancelamento está pendente e responder de acordo ou ignorar a solicitação.
+5.	**Chame o método CancellationTokenSource.Cancel** para fornecer uma notificação de cancelamento que cancela as operações canceláveis em andamento. Todas as operações em andamento podem usar o CancelationToken enviado como parâmetro para verificar se um cancelamento está pendente e responder de acordo ou ignorar a solicitação.
 
 A classe CancellationTokenSource implementa a interface IDisposable. Certifique-se de chamar o método CancellationTokenSource.Dispose quando terminar de usar a fonte de token de cancelamento para liberar todos os recursos não gerenciados detidos.
 
+```csharp
 //1 - Instantiate a cancellation token source
 using (CancellationTokenSource cts = new CancellationTokenSource())
 {
@@ -4355,10 +4576,16 @@ using (CancellationTokenSource cts = new CancellationTokenSource())
 }
 
 Console.WriteLine("Press enter to end the application");
+```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/cancellationtoken.png" alt="Image" width="400px" />
+</p>
  
 
 O CancellationToken é usado na tarefa assíncrona. O CancellationTokenSource é usado para sinalizar que a tarefa deve se cancelar. Nesse caso, a operação terminará quando o cancelamento for solicitado. Usuários externos da tarefa não verão nada diferente, pois a tarefa terá apenas um estado RanToCompletion. Se você deseja sinalizar para usuários externos que sua tarefa foi cancelada, você pode fazer isso lançando uma OperationCanceledException. O exemplo abaixo mostra como fazer isso.
 
+```csharp
 using (CancellationTokenSource cts = new CancellationTokenSource())
 {
     CancellationToken token = cts.Token;
@@ -4389,11 +4616,16 @@ using (CancellationTokenSource cts = new CancellationTokenSource())
 };
 
 Console.WriteLine("Press enter to end the application");
- 
+```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/taskcancel.png" alt="Image" width="400px" />
+</p>
 
 
 Em vez de capturar a exceção, você também pode adicionar uma tarefa de continuação que é executada apenas quando a tarefa é cancelada. Nesta tarefa, você tem acesso à exceção lançada e pode resolvê-la, se apropriado. O exemplo a seguir mostra como seria uma tarefa de continuação.
 
+```csharp
 //3 - Pass token to Task
 Task task = Task.Run(() =>
 {
@@ -4413,10 +4645,15 @@ Console.ReadLine();
 //5 - notify for cancellation
 cts.Cancel();
 
- 
+```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/master/.github/endapp.png" alt="Image" width="400px" />
+</p>
 
+ 
 Observe que, embora .Cancel() tenha sido chamado, o task.Status da continuação é RanToCompletion. Observe também que nenhuma AggregationException é lançada. Isso mostra que apenas chamar .Cancel() da fonte do token não define o status da tarefa como Cancelado. Para o tratamento com o ContinueWith seja utilizado com um tratamento TaskContinuationOptions.OnlyOnCanceled
 
+```csharp
 Task task = Task.Run(() =>
         {
             //4 - Mecanismo para cada tarefa ou thread para responder ao cancel
@@ -4439,17 +4676,22 @@ Console.WriteLine("Press enter to stop the task");
 Console.ReadLine();
 //5 - notify for cancellation
 cts.Cancel();
+```
 
 Se você deseja cancelar uma tarefa após um certo período de tempo, pode usar uma sobrecarga de Task.WaitAny que leva um tempo limite.
 
+```csharp
 //5 - notify for cancellation
 cts.CancelAfter(5000);
 Thread.Sleep(5000);
 Console.WriteLine();
 Console.WriteLine("Task timed out after 5s: " + task.Status);
+```
+
 
 Vimos que Barriers podem ser usadas para coordenar a chegada de vários threads no mesmo ponto. Mas o que acontece se você quiser cancelar o rocedimento? O próximo exemplo de código faz exatamente isso.
 
+```csharp
 var participants = 5;
 // We create a CancellationTokenSource to be able to initiate the cancellation
 var tokenSource = new CancellationTokenSource();
@@ -4499,3 +4741,4 @@ else
     Console.WriteLine("Too late to cancel!");
 }
 Console.WriteLine("Main thread is done!");
+```
